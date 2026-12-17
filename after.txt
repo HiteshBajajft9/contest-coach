@@ -1,0 +1,85 @@
+
+#1  How does path compression work?
+  0.77  Disjoint Set Union > Path compression optimization
+  0.72  Disjoint Set Union > Storing the DSU by maintaining a clear tree structure / Online bridge finding in $O(\alpha(n))$ on average
+  0.71  Disjoint Set Union > Support distances up to representative
+  0.70  Lowest Common Ancestor - Binary Lifting > LCA with $O(n)$ space and preprocessing time
+  0.70  Disjoint Set Union > Time complexity
+
+#1  Check if two people are in the same group
+  0.60  Disjoint Set Union > Introduction
+  0.60  Disjoint Set Union > Support distances up to representative
+  0.60  Disjoint Set Union > Support the parity of the path length / Checking bipartiteness online
+  0.60  Disjoint Set Union > Naive implementation
+  0.59  Disjoint Set Union > Connected components in a graph
+
+#2  Sum of a range when values keep changing
+  0.66  Sparse Table > Range Sum Queries
+  0.64  Segment Tree > Dynamic segment tree
+  0.64  Fenwick Tree > Overview
+  0.64  Sqrt Decomposition > Description
+  0.64  Fenwick Tree > Finding sum in one-dimensional array
+
+#2  Add a value to every element in a range
+  0.67  Fenwick Tree > 2. Range Update and Point Query
+  0.66  Segment Tree > Range updates (Lazy Propagation)
+  0.66  Fenwick Tree > Overview
+  0.66  Fenwick Tree > 3. Range Update and Range Query
+  0.66  Fenwick Tree > Overview
+
+MISSING  Shortest path when no edge is negative
+  0.74  Bellman-Ford Algorithm > Shortest Path Faster Algorithm (SPFA)
+  0.72  Bellman-Ford Algorithm > Introduction
+  0.71  Bellman-Ford Algorithm > Description of the algorithm
+  0.70  Floyd-Warshall Algorithm > Introduction
+  0.70  Bellman-Ford Algorithm > Implementation:
+
+#1  Detect a negative cycle
+  0.77  Bellman-Ford Algorithm > The case of a negative cycle
+  0.77  Bellman-Ford Algorithm > Implementation:
+  0.76  Floyd-Warshall Algorithm > The case of negative cycles
+  0.75  Bellman-Ford Algorithm > Shortest Path Faster Algorithm (SPFA)
+  0.74  Bellman-Ford Algorithm > Introduction
+
+#1  Connect all cities with minimum total cost
+  0.69  Minimum spanning tree - Kruskal's algorithm > Introduction
+  0.66  Minimum spanning tree - Kruskal's algorithm > Kruskal's algorithm
+  0.66  Minimum spanning tree - Kruskal's algorithm > The simplest implementation
+  0.65  Minimum spanning tree - Kruskal's algorithm > Proof of correctness
+  0.64  Minimum spanning tree - Kruskal's algorithm > Properties of the minimum spanning tree
+
+#1  Order tasks so that dependencies come first
+  0.65  Topological Sorting > Introduction
+  0.64  Topological Sorting > The Algorithm
+  0.64  Topological Sorting > Implementation
+  0.60  Depth First Search > Applications of Depth First Search
+  0.57  Depth First Search > Introduction
+
+#1  Find all primes up to n
+  0.70  Sieve of Eratosthenes > Implementation
+  0.69  Sieve of Eratosthenes > Introduction
+  0.69  Sieve of Eratosthenes > Sieving till root
+  0.68  Sieve of Eratosthenes > Segmented Sieve
+  0.67  Sieve of Eratosthenes > Find primes in range
+
+#1  Compute a^n mod m quickly
+  0.75  Binary Exponentiation > Effective computation of large exponents modulo a number
+  0.71  Binary Exponentiation > Algorithm
+  0.71  Binary Exponentiation > Introduction
+  0.70  Binary Exponentiation > Variation of binary exponentiation: multiplying two numbers modulo $m$
+  0.68  Binary Exponentiation > Implementation
+
+#1  Minimum of a range when the array never changes
+  0.75  Sparse Table > Range Minimum Queries (RMQ)
+  0.73  Fenwick Tree > Finding minimum of $[0, r]$ in one-dimensional array
+  0.72  Sparse Table > Introduction
+  0.72  Segment Tree > Preserving the history of its values (Persistent Segment Tree)
+  0.70  Segment Tree > Saving the entire subarrays in each vertex
+
+Unrelated questions:
+  0.49  How do I cook biryani?  (Binary search)
+  0.53  Centre a div in CSS  (Binary search)
+  0.50  Who won the cricket match?  (Dijkstra Algorithm)
+
+Right article in top 5: 10 of 11
+Right article first:    8 of 11

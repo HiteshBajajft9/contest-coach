@@ -1,0 +1,79 @@
+
+PASS  How does path compression work?
+  0.74  Disjoint Set Union > Path compression optimization
+  0.66  Disjoint Set Union > Storing the DSU by maintaining a clear tree structure / Online bridge finding in $O(\alpha(n))$ on average
+  0.66  Lowest Common Ancestor - Binary Lifting > LCA with $O(n)$ space and preprocessing time
+  0.66  Disjoint Set Union > Compress jumps along a segment / Painting subarrays offline
+  0.65  Disjoint Set Union > Compress jumps along a segment / Painting subarrays offline
+
+PASS  Check if two people are in the same group
+  0.55  Disjoint Set Union > Support distances up to representative
+  0.54  Disjoint Set Union > Naive implementation
+  0.54  Disjoint Set Union > Support the parity of the path length / Checking bipartiteness online
+  0.54  Disjoint Set Union > Support the parity of the path length / Checking bipartiteness online
+  0.54  Disjoint Set Union > Union by size / rank
+
+PASS  Sum of a range when values keep changing
+  0.60  Segment Tree > Dynamic segment tree
+  0.60  Sparse Table > Range Sum Queries
+  0.59  Sqrt Decomposition > Description
+  0.58  Segment Tree > Preserving the history of its values (Persistent Segment Tree)
+  0.58  Segment Tree > Sum queries
+
+PASS  Add a value to every element in a range
+  0.62  Fenwick Tree > 2. Range Update and Point Query
+  0.61  Fenwick Tree > 3. Range Update and Range Query
+  0.61  Segment Tree > Range updates (Lazy Propagation)
+  0.60  Fenwick Tree > One-based indexing approach
+  0.60  Fenwick Tree > Finding sum in one-dimensional array
+
+PASS  Shortest path when no edge is negative
+  0.67  Floyd-Warshall Algorithm > Introduction
+  0.66  Bellman-Ford Algorithm > Introduction
+  0.66  Bellman-Ford Algorithm > The proof of the algorithm
+  0.66  Bellman-Ford Algorithm > Shortest Path Faster Algorithm (SPFA)
+  0.66  Dijkstra Algorithm > Introduction
+
+PASS  Detect a negative cycle
+  0.74  Bellman-Ford Algorithm > The case of a negative cycle
+  0.73  Floyd-Warshall Algorithm > The case of negative cycles
+  0.72  Bellman-Ford Algorithm > Implementation:
+  0.70  Bellman-Ford Algorithm > Shortest Path Faster Algorithm (SPFA)
+  0.69  Bellman-Ford Algorithm > Introduction
+
+PASS  Connect all cities with minimum total cost
+  0.64  Minimum spanning tree - Kruskal's algorithm > Introduction
+  0.62  Minimum spanning tree - Kruskal's algorithm > Kruskal's algorithm
+  0.61  Minimum spanning tree - Kruskal's algorithm > Proof of correctness
+  0.61  Minimum spanning tree - Kruskal's algorithm > The simplest implementation
+  0.61  Minimum spanning tree - Kruskal's algorithm > Properties of the minimum spanning tree
+
+PASS  Order tasks so that dependencies come first
+  0.61  Topological Sorting > Introduction
+  0.59  Topological Sorting > The Algorithm
+  0.58  Topological Sorting > Implementation
+  0.54  Depth First Search > Applications of Depth First Search
+  0.52  Depth First Search > Introduction
+
+PASS  Find all primes up to n
+  0.68  Sieve of Eratosthenes > Introduction
+  0.66  Sieve of Eratosthenes > Sieving till root
+  0.65  Sieve of Eratosthenes > Implementation
+  0.63  Sieve of Eratosthenes > Asymptotic analysis
+  0.63  Sieve of Eratosthenes > Segmented Sieve
+
+PASS  Compute a^n mod m quickly
+  0.74  Binary Exponentiation > Effective computation of large exponents modulo a number
+  0.69  Binary Exponentiation > Algorithm
+  0.69  Binary Exponentiation > Variation of binary exponentiation: multiplying two numbers modulo $m$
+  0.67  Binary Exponentiation > Introduction
+  0.66  String Hashing > Fast hash calculation of substrings of given string
+
+PASS  Minimum of a range when the array never changes
+  0.70  Sparse Table > Range Minimum Queries (RMQ)
+  0.69  Fenwick Tree > Finding minimum of $[0, r]$ in one-dimensional array
+  0.66  Sparse Table > Introduction
+  0.65  Disjoint Set Union > Offline RMQ (range minimum query) in $O(\alpha(n))$ on average / Arpa's trick
+  0.65  Segment Tree > Saving the entire subarrays in each vertex
+
+11 of 11 passed
