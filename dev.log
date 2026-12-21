@@ -1,0 +1,91 @@
+
+> rag-chatbot@0.1.0 dev
+> next dev
+
+▲ Next.js 16.5.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.35:3000
+- Environments: .env.local
+✓ Ready in 711ms
+⚠ Warning: Next.js ignored package-lock.json in /home/hiteshb because it is outside the current Git repository (/home/hiteshb/Desktop/contest-coach).
+ To use this directory, set `turbopack.root` in your Next.js config.
+
+✓ Running next.config.ts took 74ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  · serverActions
+
+Clerk - DEPRECATION WARNING: "createRouteMatcher" is deprecated and will be removed in the next major release.
+Use resource-based auth checks instead. Move auth checks into each page, layout, API route, or Server Function that accesses protected data. Middleware-based auth checks rely on path matching, which can diverge from how Next.js routes requests and leave protected resources reachable. For a migration guide, see: https://clerk.com/docs/guides/development/upgrading/upgrade-guides/migrate-from-create-route-matcher
+Attention: Clerk collects telemetry data from its SDKs when connected to development instances.
+The data collected is used to inform Clerk's product roadmap.
+To learn more, including how to opt-out from the telemetry program, visit: https://clerk.com/docs/telemetry.
+
+○ Compiling /chat ...
+◇ injected env (0) from .env.local
+ POST /api/chat 200 in 3.9s (next.js: 1044ms, proxy.ts: 50ms, application-code: 2.8s)
+ GET /chat 200 in 7.8s (next.js: 4.9s, proxy.ts: 1372ms, application-code: 1499ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+SEARCH: Disjoint Set Union Union-Find
+   0.77 Disjoint Set Union > Introduction
+   0.75 Disjoint Set Union > Naive implementation
+   0.75 Disjoint Set Union > Connected components in a graph
+   0.74 Disjoint Set Union > Storing the DSU explicitly in a set list / Applications of this idea when merging various data structures
+   0.74 Disjoint Set Union > Build an efficient data structure
+SEARCH: Disjoint Set Union
+   0.78 Disjoint Set Union > Introduction
+   0.76 Disjoint Set Union > Naive implementation
+   0.75 Disjoint Set Union > Connected components in a graph
+   0.75 Disjoint Set Union > Build an efficient data structure
+   0.75 Disjoint Set Union > Storing the DSU explicitly in a set list / Applications of this idea when merging various data structures
+ POST /api/chat 200 in 4.6s (next.js: 13ms, proxy.ts: 14ms, application-code: 4.6s)
+ POST /api/chat 200 in 2.9s (next.js: 158ms, proxy.ts: 829ms, application-code: 1868ms)
+ GET /chat 200 in 401ms (next.js: 266ms, proxy.ts: 13ms, application-code: 122ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+SEARCH: Disjoint Set Union
+   0.78 Disjoint Set Union > Introduction
+   0.76 Disjoint Set Union > Naive implementation
+   0.75 Disjoint Set Union > Connected components in a graph
+   0.75 Disjoint Set Union > Build an efficient data structure
+   0.75 Disjoint Set Union > Storing the DSU explicitly in a set list / Applications of this idea when merging various data structures
+ POST /api/chat 200 in 16.4s (next.js: 140ms, proxy.ts: 11ms, application-code: 16.3s)
+✓ Compiled in 680ms
+✓ Compiled in 309ms
+SEARCH: Disjoint Set Union
+   0.78 Disjoint Set Union > Introduction
+   0.76 Disjoint Set Union > Naive implementation
+   0.75 Disjoint Set Union > Connected components in a graph
+   0.75 Disjoint Set Union > Build an efficient data structure
+   0.75 Disjoint Set Union > Storing the DSU explicitly in a set list / Applications of this idea when merging various data structures
+ POST /api/chat 200 in 17.8s (next.js: 13ms, proxy.ts: 1248ms, application-code: 16.6s)
+✓ Compiled in 365ms
+SEARCH: shortest path Dijkstra
+   0.71 Dijkstra Algorithm > Implementation
+   0.71 Dijkstra Algorithm > Introduction
+   0.71 Dijkstra Algorithm > Algorithm
+   0.70 Dijkstra Algorithm > Proof
+   0.70 Dijkstra Algorithm > Restoring Shortest Paths
+ POST /api/chat 200 in 23.4s (next.js: 7ms, proxy.ts: 1876ms, application-code: 21.5s)
+Error [AI_StreamProviderError]: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+    at ignore-listed frames {
+  cause: undefined,
+  type: 'UNAVAILABLE',
+  code: 503,
+  statusCode: 503,
+  isRetryable: true,
+  data: {
+    code: 503,
+    message: 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.',
+    status: 'UNAVAILABLE'
+  }
+}
+ POST /api/chat 200 in 2.5s (next.js: 5ms, proxy.ts: 11ms, application-code: 2.4s)
+ POST /api/chat 200 in 5.6s (next.js: 10ms, proxy.ts: 1133ms, application-code: 4.4s)
+SEARCH: string matching KMP algorithm prefix function
+   0.78 Prefix function. Knuth–Morris–Pratt algorithm > Prefix function definition
+   0.77 Prefix function. Knuth–Morris–Pratt algorithm > Motivation
+   0.76 Prefix function. Knuth–Morris–Pratt algorithm > Final algorithm
+   0.75 Prefix function. Knuth–Morris–Pratt algorithm > Search for a substring in a string. The Knuth-Morris-Pratt algorithm
+   0.75 Prefix function. Knuth–Morris–Pratt algorithm > Implementation
+ POST /api/chat 200 in 55s (next.js: 11ms, proxy.ts: 13ms, application-code: 55s)

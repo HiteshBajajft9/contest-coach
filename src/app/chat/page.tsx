@@ -5,6 +5,7 @@ import type { ChatMessage } from "@/app/api/chat/route";
 import { useState, Fragment } from "react";
 
 import { useChat } from "@ai-sdk/react";
+import { HintCard } from "@/components/hint-card";
 
 import {
   PromptInput,
@@ -50,19 +51,48 @@ export default function RAGChatBot() {
                                 <div key={message.id}>
                                     {message.parts.map((part, index) => {
                                     switch (part.type) {
+                                        case "tool-showHints": {
+                                        // Wait until all 4 fields have arrived
+                                        if (part.state !== "input-available" && part.state !== "output-available") return null;
+
+                                        // Wait until the answer has finished: only then do we know if hints are coming
+                                        const isLatest = message.id === messages.at(-1)?.id;
+                                        if (isLatest && (status === "submitted" || status === "streaming")) return null;
+
+                                        // Collect the links from every search in this message, without repeats
+                                        const sources = message.parts
+                                            .flatMap((p) =>
+                                            p.type === "tool-searchArticles" && p.state === "output-available" ? p.output : []
+                                            )
+                                            .filter((s, n, all) => all.findIndex((x) => x.url === s.url && x.heading === s.heading) === n);
+
+                                        return <HintCard key={`${message.id}-${index}`} {...part.input} sources={sources} />;
+                                        }
                                         case "tool-searchArticles": {
-                                            if (part.state !== "output-available") return null;
+                                        if (part.state === "output-error") {
                                             return (
-                                                <div key={`${message.id}-${index}`} className="mb-2 text-sm">
-                                                {part.output.length > 0 && <p>Sections searched:</p>}
-                                                {part.output.map((source, n) => (
-                                                    <a key={n} href={source.url} target="_blank" rel="noreferrer" className="block underline">
-                                                    {source.title} &gt; {source.heading}
-                                                    </a>
-                                                ))}
-                                                </div>
+                                            <p key={`${message.id}-${index}`} className="text-sm text-red-600">
+                                                Search failed. Please try again.
+                                            </p>
                                             );
-                                            }
+                                        }
+                                        if (part.state !== "output-available") return null;
+
+                                        // In hint mode, the HintCard shows the sources after the solution
+                                        if (message.parts.some((p) => p.type === "tool-showHints")) return null;
+
+                                        return (
+                                            <div key={`${message.id}-${index}`} className="mb-2 text-sm">
+                                            {part.output.length > 0 && <p>Sections searched:</p>}
+                                            {part.output.length === 0 && <p>No matching sections found.</p>}
+                                            {part.output.map((source, n) => (
+                                                <a key={n} href={source.url} target="_blank" rel="noreferrer" className="block underline">
+                                                {source.title} &gt; {source.heading}
+                                                </a>
+                                            ))}
+                                            </div>
+                                        );
+                                        }
                                         case "text":
                                         return (
                                             <Fragment key={`${message.id}-${index}`}>
