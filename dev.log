@@ -89,3 +89,29 @@ SEARCH: string matching KMP algorithm prefix function
    0.75 Prefix function. Knuth–Morris–Pratt algorithm > Search for a substring in a string. The Knuth-Morris-Pratt algorithm
    0.75 Prefix function. Knuth–Morris–Pratt algorithm > Implementation
  POST /api/chat 200 in 55s (next.js: 11ms, proxy.ts: 13ms, application-code: 55s)
+SEARCH: hiteshbajaj practice handle
+   0.57 Binary search > Binary Search
+   0.56 Binary search > Parallel Binary Search
+   0.56 Lowest Common Ancestor - Binary Lifting > Implementation
+   0.56 Disjoint Set Union > Introduction
+   0.56 Finding bridges in a graph in $O(N+M)$ > Implementation
+ POST /api/chat 200 in 10.8s (next.js: 400ms, proxy.ts: 1619ms, application-code: 8.8s)
+ GET /chat 200 in 1124ms (next.js: 740ms, proxy.ts: 11ms, application-code: 373ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+SEARCH: hiteshbajaj
+   0.59 Dijkstra Algorithm > Algorithm
+   0.59 Dijkstra Algorithm > Proof
+   0.59 Dijkstra Algorithm > Proof
+   0.59 Finding bridges in a graph in $O(N+M)$ > Introduction
+   0.58 Finding bridges in a graph in $O(N+M)$ > Algorithm
+ POST /api/chat 200 in 16.9s (next.js: 7ms, proxy.ts: 13ms, application-code: 16.8s)
+✓ Compiled in 1140ms
+✓ Compiled in 1437ms
+SEARCH: binary search
+   0.73 Binary search > Search in sorted arrays
+   0.72 Binary search > Implementation
+   0.72 Binary search > Binary Search
+   0.71 Binary search > Search in sorted arrays
+   0.71 Binary search > Search on arbitrary predicate
+ POST /api/chat 200 in 12.0s (next.js: 49ms, proxy.ts: 11ms, application-code: 11.9s)
+ POST /api/chat 200 in 3.3s (next.js: 4ms, proxy.ts: 490ms, application-code: 2.8s)

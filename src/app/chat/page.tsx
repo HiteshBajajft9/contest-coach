@@ -6,6 +6,7 @@ import { useState, Fragment } from "react";
 
 import { useChat } from "@ai-sdk/react";
 import { HintCard } from "@/components/hint-card";
+import { CodeforcesCard } from "@/components/codeforces-card";
 
 import {
   PromptInput,
@@ -51,6 +52,10 @@ export default function RAGChatBot() {
                                 <div key={message.id}>
                                     {message.parts.map((part, index) => {
                                     switch (part.type) {
+                                        case "tool-analyzeCodeforces": {
+                                            if (part.state !== "output-available") return null;
+                                            return <CodeforcesCard key={`${message.id}-${index}`} {...part.output} />;
+                                        }
                                         case "tool-showHints": {
                                         // Wait until all 4 fields have arrived
                                         if (part.state !== "input-available" && part.state !== "output-available") return null;

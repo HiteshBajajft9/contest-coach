@@ -2,6 +2,7 @@ import { streamText, UIMessage, convertToModelMessages, UIDataTypes, InferUITool
 import { google } from "@ai-sdk/google";
 import { z } from "zod";
 import { searchChunks } from "@/lib/search-chunks";
+import { analyzeSubmissions, fetchSubmissions } from "@/lib/codeforces";
 
 const tools = {
   searchArticles: tool({
@@ -72,6 +73,25 @@ const tools = {
     // Nothing to run on the server: the page does the showing.
     execute: async () => "The hints are shown to the user.",
   }),
+  analyzeCodeforces: tool({
+    description:
+      "Analyse a user's recent Codeforces submissions to find their weakest topics. Use when the user gives a Codeforces handle or asks what to practise.",
+    inputSchema: z.object({
+      handle: z.string().describe("The user's Codeforces handle"),
+    }),
+    execute: async ({ handle }) => {
+      try {
+        const submissions = await fetchSubmissions(handle);
+        return { handle, ...analyzeSubmissions(submissions) };
+      } catch (error) {
+        // Return the problem instead of throwing, so the LLM can explain it
+        return {
+          handle,
+          error: error instanceof Error ? error.message : "Could not reach Codeforces.",
+        };
+      }
+    },
+  }),
 };
 
 export type ChatTools = InferUITools<typeof tools>;
@@ -90,7 +110,12 @@ Two kinds of messages:
 1. The user describes a PROBLEM they are trying to solve (input, constraints, a task, "I'm stuck", "TLE"):
    call showHints. Do not write any other text, so nothing is given away.
 2. The user asks to EXPLAIN a topic ("how does path compression work?"):
-   answer normally in a few clear paragraphs. Do not call showHints.`;
+   answer normally in a few clear paragraphs. Do not call showHints.
+3. The user gives a Codeforces handle or asks what to practise:
+   call analyzeCodeforces first. Then call searchArticles for their weakest topic that the articles cover.
+   Explain what the numbers show, recommend the article sections to read, and suggest retrying their unsolved problems.
+   If no article covers a weak topic, say so and base your advice only on the numbers.
+   If analyzeCodeforces returns an error, explain it (for example, the handle does not exist).`;
 
 export async function POST(req: Request) {
   try {
@@ -101,11 +126,11 @@ export async function POST(req: Request) {
       messages: await convertToModelMessages(messages),
       tools,
       system: SYSTEM_PROMPT,
-      stopWhen: [stepCountIs(4), hasToolCall("showHints")],
+      stopWhen: [stepCountIs(5), hasToolCall("showHints")],
 
       prepareStep: ({ stepNumber }) =>
         stepNumber === 0
-          ? { toolChoice: { type: "tool", toolName: "searchArticles" } }
+          ? { toolChoice: "required", activeTools: ["searchArticles", "analyzeCodeforces"] }
           : {},
     });
 
