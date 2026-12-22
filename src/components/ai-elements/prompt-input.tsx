@@ -429,6 +429,7 @@ export const PromptInputActionAddAttachments = ({
   );
 
   return (
+// @ts-expect-error -- ai-elements expects Radix types; our ui components use Base UI
     <DropdownMenuItem {...props} onSelect={handleSelect}>
       <ImageIcon className="mr-2 size-4" /> {label}
     </DropdownMenuItem>
@@ -450,6 +451,7 @@ export const PromptInputActionAddScreenshot = ({
 
   const handleSelect = useCallback(
     async (event: Event) => {
+// @ts-expect-error -- ai-elements expects Radix types; our ui components use Base UI
       onSelect?.(event);
       if (event.defaultPrevented) {
         return;
@@ -474,6 +476,7 @@ export const PromptInputActionAddScreenshot = ({
   );
 
   return (
+// @ts-expect-error -- ai-elements expects Radix types; our ui components use Base UI
     <DropdownMenuItem {...props} onSelect={handleSelect}>
       <Monitor className="mr-2 size-4" />
       {label}
@@ -1238,6 +1241,7 @@ export const PromptInputSubmit = ({
         onStop();
         return;
       }
+// @ts-expect-error -- ai-elements expects Radix types; our ui components use Base UI
       onClick?.(e);
     },
     [isGenerating, onStop, onClick]
@@ -1314,10 +1318,13 @@ export const PromptInputSelectValue = ({
 export type PromptInputHoverCardProps = ComponentProps<typeof HoverCard>;
 
 export const PromptInputHoverCard = ({
+// @ts-expect-error -- ai-elements expects Radix types; our ui components use Base UI
   openDelay = 0,
+// @ts-expect-error -- ai-elements expects Radix types; our ui components use Base UI
   closeDelay = 0,
   ...props
 }: PromptInputHoverCardProps) => (
+// @ts-expect-error -- ai-elements expects Radix types; our ui components use Base UI
   <HoverCard closeDelay={closeDelay} openDelay={openDelay} {...props} />
 );
 

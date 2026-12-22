@@ -31,7 +31,7 @@ export function Navigation() {
             </SignUpButton>
           </Show>
           <Show when="signed-in">
-            <SignOutButton mode="modal">
+            <SignOutButton>
               <Button variant="outline" size="sm">
                 Sign Out
               </Button>
