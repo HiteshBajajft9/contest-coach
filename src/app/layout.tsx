@@ -1,17 +1,38 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
 import { ClerkProvider } from "@clerk/nextjs";
+import type { Metadata } from "next";
+import {
+  Caveat,
+  Geist,
+  Instrument_Serif,
+  JetBrains_Mono,
+} from "next/font/google";
 import { Navigation } from "@/components/navigation";
+import "./globals.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const instrumentSerif = Instrument_Serif({
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-instrument-serif",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const caveat = Caveat({
+  variable: "--font-caveat",
+  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -25,15 +46,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <ClerkProvider>
       <html
         lang="en"
-        className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+        className={`${geistSans.variable} ${jetbrainsMono.variable} ${instrumentSerif.variable} ${caveat.variable} h-full antialiased`}
         suppressHydrationWarning
       >
         <head>
-          {/* Apply the saved or system theme before the first paint, so there is no flash */}
+          {/* Default to light ("paper") theme; only apply dark ("blueprint") when explicitly saved */}
           <script
             // biome-ignore lint/security/noDangerouslySetInnerHtml: fixed string, no user input; runs before paint as the Next guide recommends
             dangerouslySetInnerHTML={{
-              __html: `(function(){try{var t=localStorage.getItem("theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}})()`,
+              __html: `(function(){try{if(localStorage.getItem("theme")==="dark")document.documentElement.classList.add("dark")}catch(e){}})()`,
             }}
           />
         </head>

@@ -15,13 +15,15 @@ export function ThemeToggle() {
 
   return (
     <Button
+      type="button"
       variant="ghost"
       size="icon"
       onClick={toggle}
       aria-label="Toggle dark mode"
+      className="rounded-sm border border-transparent text-foreground/85 hover:border-border hover:bg-accent hover:text-foreground focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/60"
     >
-      <SunIcon className="hidden size-4 dark:block" />
-      <MoonIcon className="size-4 dark:hidden" />
+      <SunIcon className="hidden size-4 dark:block" aria-hidden="true" />
+      <MoonIcon className="size-4 dark:hidden" aria-hidden="true" />
     </Button>
   );
 }

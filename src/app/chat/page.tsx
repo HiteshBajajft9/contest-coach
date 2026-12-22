@@ -63,7 +63,7 @@ function hasVisibleContent(message: ChatMessage) {
 
 export default function RAGChatBot() {
     const [input, setInput] = useState("");
-    const { messages, sendMessage, status, stop } = useChat<ChatMessage>();
+    const { messages, sendMessage, status, stop, error } = useChat<ChatMessage>();
 
     const handleSubmit = (message: PromptInputMessage) => {
         if (message.text) {
@@ -82,21 +82,21 @@ export default function RAGChatBot() {
                 <div className="flex min-h-0 flex-1 flex-col overflow-y-auto">
                 <div className="my-auto flex flex-col items-center gap-5 py-6 text-center sm:gap-6 sm:py-8">
                     <div className="space-y-2">
-                        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">What are you working on?</h1>
+                        <h1 className="font-heading text-[2rem] leading-[1.08] font-normal tracking-[-0.01em] text-foreground sm:text-[2.75rem]">What are you working on?</h1>
                         <p className="mx-auto max-w-md text-sm text-muted-foreground sm:text-base">
                             Paste a problem for step-by-step hints, ask about an algorithm, or share your Codeforces handle for practice advice.
                         </p>
                     </div>
-                    <div className="grid w-full gap-2 sm:grid-cols-3 sm:gap-3">
+                    <div className="grid w-full gap-2.5 sm:grid-cols-3 sm:gap-3">
                         {EXAMPLES.map(({ icon: Icon, label, prompt }) => (
                             <button
                                 key={label}
                                 type="button"
                                 onClick={() => sendMessage({ text: prompt })}
-                                className="group flex flex-col gap-1.5 rounded-xl border bg-card p-3 text-left sm:gap-2 sm:p-4 text-sm transition-colors hover:border-foreground/20 hover:bg-muted/50 focus-visible:outline-2"
+                                className="paper-shadow group flex flex-col gap-1.5 rounded-sm border border-border border-t-2 border-t-red-pen/65 bg-card p-3 text-left text-sm transition-colors hover:border-foreground/40 hover:bg-accent/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:gap-2 sm:p-4"
                             >
-                                <span className="flex items-center gap-2 font-medium">
-                                    <Icon className="size-4 text-muted-foreground group-hover:text-foreground" />
+                                <span className="flex items-center gap-2 font-sans font-semibold text-foreground">
+                                    <Icon aria-hidden="true" className="size-4 shrink-0 text-ink-soft group-hover:text-foreground" />
                                     {label}
                                 </span>
                                 <span className="line-clamp-2 text-muted-foreground sm:line-clamp-3">{prompt}</span>
@@ -120,10 +120,6 @@ export default function RAGChatBot() {
                                         case "tool-showHints": {
                                         // Show only the hints that passed the Hint 1 check
                                         if (part.state !== "output-available" || !part.output.accepted) return null;
-
-                                        // Wait until the answer has finished: only then do we know if hints are coming
-                                        const isLatest = message.id === messages.at(-1)?.id;
-                                        if (isLatest && (status === "submitted" || status === "streaming")) return null;
 
                                         // Collect the links from every search in this message, without repeats
                                         const sources = message.parts
@@ -174,6 +170,8 @@ export default function RAGChatBot() {
                                     {/* The sections that were searched, shown after the answer text */}
                                     {message.parts.map((part, index) => {
                                         if (part.type !== "tool-searchArticles" || part.state !== "output-available") return null;
+                                        // Wait until the answer has finished: only then do we know if hints are coming
+                                        if (message.id === messages.at(-1)?.id && isBusy) return null;
 
                                         // In hint mode, the HintCard shows the sources after the solution
                                         if (message.parts.some((p) => p.type === "tool-showHints")) return null;
@@ -201,6 +199,7 @@ export default function RAGChatBot() {
                     <ConversationScrollButton />
                 </Conversation>
             )}
+            {error && <p className="text-sm text-destructive">{error.message}</p>}
             <PromptInput onSubmit={handleSubmit} className="shrink-0">
                 <PromptInputBody>
                     <PromptInputTextarea

@@ -14,9 +14,33 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-geist-sans);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-heading: var(--font-instrument-serif), Georgia, serif;
+  --font-hand: var(--font-caveat), cursive;
+  --color-paper-grid: var(--paper-grid);
+  --color-paper-grid-major: var(--paper-grid-major);
+  --color-ink-soft: var(--ink-soft);
+  --color-highlighter: var(--highlighter);
+  --color-highlighter-swipe: var(--highlighter-swipe);
+  --color-red-pen: var(--red-pen);
+  --color-red-pen-ink: var(--red-pen-ink);
+  --color-sticky-note: var(--sticky-note);
+  --color-sticky-note-locked: var(--sticky-note-locked);
+  --color-verdict-ok: var(--verdict-ok);
+  --color-verdict-ok-bg: var(--verdict-ok-bg);
+  --color-verdict-wa: var(--verdict-wa);
+  --color-verdict-wa-bg: var(--verdict-wa-bg);
+  --color-verdict-tle: var(--verdict-tle);
+  --color-verdict-tle-bg: var(--verdict-tle-bg);
+  --color-cf-newbie: var(--cf-newbie);
+  --color-cf-pupil: var(--cf-pupil);
+  --color-cf-specialist: var(--cf-specialist);
+  --color-cf-expert: var(--cf-expert);
+  --color-cf-cm: var(--cf-cm);
+  --color-cf-master: var(--cf-master);
+  --color-cf-gm: var(--cf-gm);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -56,82 +80,192 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --background: #f7f3ea;
+  --foreground: #1b2a4a;
+  --card: #fffcf5;
+  --card-foreground: #1b2a4a;
+  --popover: #fffcf5;
+  --popover-foreground: #1b2a4a;
+  --primary: #1b2a4a;
+  --primary-foreground: #f7f3ea;
+  --secondary: #ece6d8;
+  --secondary-foreground: #1b2a4a;
+  --muted: #ece6d8;
+  --muted-foreground: #4a5873;
+  --accent: #e6dfce;
+  --accent-foreground: #1b2a4a;
+  --destructive: #b82e2e;
+  --border: #cfc6b4;
+  --input: #c5bbaa;
+  --ring: #1b2a4a;
+  --chart-1: #1b2a4a;
+  --chart-2: #036e7a;
+  --chart-3: #a64f00;
+  --chart-4: #6b3fa0;
+  --chart-5: #5c6066;
+  --radius: 0.25rem;
+  --sidebar: #f1ece0;
+  --sidebar-foreground: #1b2a4a;
+  --sidebar-primary: #1b2a4a;
+  --sidebar-primary-foreground: #f7f3ea;
+  --sidebar-accent: #e6dfce;
+  --sidebar-accent-foreground: #1b2a4a;
+  --sidebar-border: #cfc6b4;
+  --sidebar-ring: #1b2a4a;
+
+  /* Contest Notebook tokens — Light ("Paper") */
+  --paper-grid: rgba(27, 42, 74, 0.07);
+  --paper-grid-major: rgba(27, 42, 74, 0.12);
+  --paper-shadow:
+    0 2px 0 rgba(27, 42, 74, 0.1), 0 8px 20px rgba(27, 42, 74, 0.08);
+  --ink-soft: #4a5873;
+  --highlighter: #ffe45c;
+  --highlighter-swipe: #ffe45c;
+  --red-pen: #d64545;
+  --red-pen-ink: #b82e2e;
+  --sticky-note: #fff6c2;
+  --sticky-note-locked: #ede7d7;
+
+  /* Codeforces verdict tokens */
+  --verdict-ok: #166e2e;
+  --verdict-ok-bg: #e4f2e7;
+  --verdict-wa: #b82e2e;
+  --verdict-wa-bg: #fceaea;
+  --verdict-tle: #6b3fa0;
+  --verdict-tle-bg: #f2ecf9;
+
+  /* Codeforces rank colours (WCAG AA on paper & card) */
+  --cf-newbie: #5c6066;
+  --cf-pupil: #007000;
+  --cf-specialist: #036e7a;
+  --cf-expert: #1d35d4;
+  --cf-cm: #8a008a;
+  --cf-master: #a64f00;
+  --cf-gm: #bf0000;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --background: #0e1f3b;
+  --foreground: #f2ebdc;
+  --card: #142a4e;
+  --card-foreground: #f2ebdc;
+  --popover: #18325b;
+  --popover-foreground: #f2ebdc;
+  --primary: #f2ebdc;
+  --primary-foreground: #0e1f3b;
+  --secondary: #1a3560;
+  --secondary-foreground: #f2ebdc;
+  --muted: #1a3560;
+  --muted-foreground: #afc0db;
+  --accent: #214070;
+  --accent-foreground: #f2ebdc;
+  --destructive: #ff7a7a;
+  --border: #2c4b7a;
+  --input: #35598f;
+  --ring: #ffe45c;
+  --chart-1: #f2ebdc;
+  --chart-2: #5ed8d8;
+  --chart-3: #ffad5c;
+  --chart-4: #c8a2ff;
+  --chart-5: #b0bccf;
+  --sidebar: #0b1830;
+  --sidebar-foreground: #f2ebdc;
+  --sidebar-primary: #f2ebdc;
+  --sidebar-primary-foreground: #0e1f3b;
+  --sidebar-accent: #1a3560;
+  --sidebar-accent-foreground: #f2ebdc;
+  --sidebar-border: #2c4b7a;
+  --sidebar-ring: #ffe45c;
+
+  /* Contest Notebook tokens — Dark ("Blueprint") */
+  --paper-grid: rgba(159, 198, 255, 0.1);
+  --paper-grid-major: rgba(159, 198, 255, 0.18);
+  --paper-shadow: 0 2px 0 rgba(0, 0, 0, 0.35), 0 10px 24px rgba(0, 0, 0, 0.35);
+  --ink-soft: #afc0db;
+  --highlighter: #ffe45c;
+  --highlighter-swipe: rgba(255, 228, 92, 0.25);
+  --red-pen: #ff7a7a;
+  --red-pen-ink: #ff7a7a;
+  --sticky-note: #233b5e;
+  --sticky-note-locked: #122442;
+
+  /* Codeforces verdict tokens */
+  --verdict-ok: #6ee787;
+  --verdict-ok-bg: #173a32;
+  --verdict-wa: #ff7a7a;
+  --verdict-wa-bg: #3a2033;
+  --verdict-tle: #c8a2ff;
+  --verdict-tle-bg: #29244d;
+
+  /* Codeforces rank colours (WCAG AA on blueprint & card) */
+  --cf-newbie: #b0bccf;
+  --cf-pupil: #6ce06c;
+  --cf-specialist: #5ed8d8;
+  --cf-expert: #8fa8ff;
+  --cf-cm: #df8eff;
+  --cf-master: #ffad5c;
+  --cf-gm: #ff7575;
+}
+
+@layer utilities {
+  .notebook-grid {
+    background-color: var(--background);
+    background-image:
+      linear-gradient(to right, var(--paper-grid-major) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--paper-grid-major) 1px, transparent 1px),
+      linear-gradient(to right, var(--paper-grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--paper-grid) 1px, transparent 1px);
+    background-size:
+      120px 120px,
+      120px 120px,
+      24px 24px,
+      24px 24px;
+    background-position: -1px -1px;
+  }
+
+  .paper-shadow {
+    box-shadow: var(--paper-shadow);
+  }
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
-  body {
-    @apply bg-background text-foreground;
-  }
   html {
     @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background-image:
+      linear-gradient(to right, var(--paper-grid-major) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--paper-grid-major) 1px, transparent 1px),
+      linear-gradient(to right, var(--paper-grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--paper-grid) 1px, transparent 1px);
+    background-size:
+      120px 120px,
+      120px 120px,
+      24px 24px,
+      24px 24px;
+    background-position: -1px -1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .rough-annotation path {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
   }
 }
