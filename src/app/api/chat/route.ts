@@ -1,6 +1,8 @@
 import { streamText, UIMessage, convertToModelMessages, UIDataTypes, InferUITools } from "ai";
 import { coachSettings, tools } from "@/lib/coach";
 
+export const maxDuration = 60; // answers can take up to a minute
+
 export type ChatTools = InferUITools<typeof tools>;
 export type ChatMessage = UIMessage<never, UIDataTypes, ChatTools>;
 
