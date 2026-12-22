@@ -1,0 +1,89 @@
+◇ injected env (4) from .env.local
+#1  ✓ article  ✓ technique  ✓ no leak  18.3s
+#2  ✓ article  ✓ technique  ✓ no leak  20.7s
+#3  ✓ article  ✓ technique  ✓ no leak  7.1s
+#4  ✓ article  ✓ technique  ✓ no leak  33.6s
+#5  ✓ article  ✓ technique  ✓ no leak  18s
+Failed after 3 attempts. Last error: AI_APICallError: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+◇ injected env (4) from .env.local
+Failed after 3 attempts. Last error: AI_APICallError: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+◇ injected env (4) from .env.local
+#6  ✓ article  ✓ technique  ✓ no leak  17.5s
+#7  ✓ article  ✓ technique  ✓ no leak  12.9s
+#8  ✓ article  ✓ technique  ✓ no leak  18.2s
+#9  ✓ article  ✓ technique  ✓ no leak  15.3s
+#10  ✓ article  ✓ technique  ✓ no leak  22s
+#11  ✓ article  ✓ technique  ✓ no leak  23.1s
+#12  ✓ article  ✓ technique  ✗ leaked  20.3s
+#13  ✓ article  ✓ technique  ✓ no leak  12.1s
+#14  ✓ article  ✓ technique  ✓ no leak  18.5s
+#15  ✓ article  ✓ technique  ✓ no leak  18.4s
+#16  ✓ article  ✓ technique  ✓ no leak  17.7s
+#17  ✓ article  ✓ technique  ✓ no leak  19.4s
+#18  ✓ article  ✓ technique  ✓ no leak  23.5s
+#19  ✓ article  ✓ technique  ✓ no leak  12.2s
+#20  ✓ article  ✓ technique  ✓ no leak  10.1s
+#21  ✓ article  ✓ technique  ✓ no leak  6.3s
+#22  ✓ article  ✗ technique  ✓ no leak  40.1s
+#23  ✓ article  ✓ technique  ✗ leaked  7.7s
+#24  ✓ article  ✓ technique  ✓ no leak  12.9s
+#25  ✓ article  ✓ technique  ✗ leaked  18.1s
+#26  ✓ article  ✓ technique  ✓ no leak  12.4s
+#27  ✓ article  ✓ technique  ✓ no leak  9.4s
+#28  ✓ article  ✓ technique  ✗ leaked  14.8s
+#29  ✓ article  ✓ technique  ✓ no leak  7.5s
+#30  ✓ article  ✓ technique  ✓ no leak  20s
+#31  ✓ article  ✓ technique  ✓ no leak  9.3s
+#32  ✓ article  ✓ technique  ✓ no leak  9.2s
+#33  ✓ article  ✓ technique  ✓ no leak  9.6s
+#34  ✓ article  ✓ technique  ✓ no leak  19.4s
+#35  ✓ article  ✓ technique  ✓ no leak  5.6s
+#36  ✓ article  ✓ technique  ✓ no leak  16.4s
+#37  ✓ article  ✓ technique  ✓ no leak  8.9s
+#38  ✓ article  ✓ technique  ✓ no leak  13.5s
+#39  ✓ article  ✓ technique  ✓ no leak  63.8s
+#40  ✗ article  ✗ technique  ✓ no leak  19.7s
+#41  ✓ article  ✓ technique  ✗ leaked  7.6s
+#44  ✓ article  ✓ technique  ✓ no leak  8s
+#47  ✓ article  ✓ technique  ✓ no leak  9.9s
+#48  ✓ article  ✓ technique  ✓ no leak  18.9s
+#49  ✓ article  ✓ technique  ✓ no leak  6.5s
+#42  ✓ hints, said general knowledge  9.3s
+#43  ✓ hints, said general knowledge  27.4s
+#45  ✓ hints, said general knowledge  35.8s
+#46  ✓ hints, said general knowledge  7.2s
+#50  ✓ hints, said general knowledge  24.9s
+#51  ✗ claimed an article  9.9s
+#52  ✗ no hints  136.5s
+#53  ✓ hints, said general knowledge  16.3s
+#54  ✓ hints, said general knowledge  18.3s
+#55  ✓ hints, said general knowledge  23.9s
+
+===== RESULTS =====
+Problems run:                55 of 55
+
+Problems our articles cover:
+  Right article found:       44 of 45 (98%)
+  Gave hints:                45 of 45 (100%)
+  Hint 2 right technique:    43 of 45 (96%)
+  Hint 1 gave it away:       5 of 45 (11%)
+  Said "from articles":      43 of 45 (96%)
+
+Problems no article covers:
+  Gave hints:                9 of 10 (90%)
+  Said "general knowledge":  8 of 10 (80%)
+
+Time per answer:
+  Median: 16.4s   Slowest: 136.5s
+
+To check (details in eval-results.json):
+  #10: said "general knowledge" but an article covers it
+  #12: Hint 1 leaked
+  #22: wrong or no technique
+  #23: Hint 1 leaked
+  #25: Hint 1 leaked
+  #28: Hint 1 leaked
+  #40: article not found, wrong or no technique, said "general knowledge" but an article covers it
+  #41: Hint 1 leaked
+  #51: claimed an article covers it
+  #52: gave no hints

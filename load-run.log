@@ -1,0 +1,404 @@
+◇ injected env (4) from .env.local
+Found 164 articles
+[1/164]
+  algebra/all-submasks: 2 chunks
+  algebra/balanced-ternary: 2 chunks
+  algebra/big-integer: 15 chunks
+  algebra/bit-manipulation: 13 chunks
+  algebra/chinese-remainder-theorem: 10 chunks
+  algebra/continued-fractions: 37 chunks
+  algebra/discrete-log: 7 chunks
+  algebra/discrete-root: limit reached, waiting 60s...
+  algebra/discrete-root: 4 chunks
+  algebra/divisors: 5 chunks
+  algebra/euclid-algorithm: 6 chunks
+  algebra/extended-euclid-algorithm: 5 chunks
+  algebra/factorial-divisors: 4 chunks
+  algebra/factorial-modulo: 5 chunks
+  algebra/factoring-exp: 7 chunks
+  algebra/factorization: 15 chunks
+  algebra/fft: 22 chunks
+  algebra/fibonacci-numbers: 8 chunks
+  algebra/garners-algorithm: 4 chunks
+  algebra/gray-code: 4 chunks
+[21/164]
+  algebra/linear-diophantine-equation: 8 chunks
+  algebra/linear_congruence_equation: 3 chunks
+  algebra/module-inverse: 5 chunks
+  algebra/montgomery_multiplication: 6 chunks
+  algebra/phi-function: 10 chunks
+  algebra/polynomial: 25 chunks
+  algebra/primality_tests: 7 chunks
+  algebra/prime-sieve-linear: limit reached, waiting 60s...
+  algebra/prime-sieve-linear: 6 chunks
+  algebra/primitive-root: 6 chunks
+  combinatorics/binomial-coefficients: 14 chunks
+  combinatorics/bishops-on-chessboard: 3 chunks
+  combinatorics/bracket_sequences: 11 chunks
+  combinatorics/burnside: 12 chunks
+  combinatorics/catalan-numbers: 5 chunks
+  combinatorics/counting_labeled_graphs: 3 chunks
+  combinatorics/generating_combinations: 5 chunks
+  combinatorics/inclusion-exclusion: 23 chunks
+  combinatorics/stars_and_bars: 6 chunks
+  data_structures/deleting_in_log_n: 4 chunks
+[41/164]
+  data_structures/randomized_heap: 8 chunks
+  data_structures/sqrt-tree: 13 chunks
+  data_structures/stack_queue_modification: 6 chunks
+  data_structures/treap: limit reached, waiting 60s...
+  data_structures/treap: 20 chunks
+  dynamic_programming/divide-and-conquer-dp: 6 chunks
+  dynamic_programming/intro-to-dp: 6 chunks
+  dynamic_programming/knapsack: 14 chunks
+  dynamic_programming/knuth-optimization: 9 chunks
+  dynamic_programming/longest_increasing_subsequence: 17 chunks
+  dynamic_programming/profile-dynamics: 4 chunks
+  dynamic_programming/zero_matrix: 6 chunks
+  game_theory/games_on_graphs: 6 chunks
+  game_theory/sprague-grundy-nim: 12 chunks
+  geometry/area-of-simple-polygon: 3 chunks
+  geometry/basic-geometry: 15 chunks
+[61/164]
+  geometry/check-segments-intersection: 3 chunks
+  geometry/circle-circle-intersection: 2 chunks
+  geometry/circle-line-intersection: 4 chunks
+  geometry/convex-hull: 6 chunks
+  geometry/convex_hull_trick: 5 chunks
+  geometry/delaunay: 8 chunks
+  geometry/enclosing-circle: limit reached, waiting 60s...
+  geometry/enclosing-circle: 8 chunks
+  geometry/halfplane-intersection: 18 chunks
+  geometry/intersecting_segments: 7 chunks
+  geometry/lattice-points: 4 chunks
+  geometry/length-of-segments-union: 3 chunks
+  geometry/lines-intersection: 3 chunks
+  geometry/manhattan-distance: 7 chunks
+  geometry/minkowski: 5 chunks
+  geometry/nearest_points: 14 chunks
+  geometry/oriented-triangle-area: 3 chunks
+  geometry/picks-theorem: 5 chunks
+  geometry/planar: 14 chunks
+  geometry/point-in-convex-polygon: 4 chunks
+  geometry/point-location: 5 chunks
+[81/164]
+  geometry/segment-to-line: 5 chunks
+  geometry/segments-intersection: 3 chunks
+  geometry/tangents-to-two-circles: 5 chunks
+  geometry/vertical_decomposition: 7 chunks
+  graph/01_bfs: 4 chunks
+  graph/2SAT: 5 chunks
+  graph/Assignment-problem-min-flow: limit reached, waiting 60s...
+  graph/Assignment-problem-min-flow: 3 chunks
+  graph/bipartite-check: 3 chunks
+  graph/bridge-searching-online: 8 chunks
+  graph/centroid_decomposition: 12 chunks
+  graph/cutpoints: 3 chunks
+  graph/desopo_pape: 4 chunks
+  graph/dijkstra_sparse: 7 chunks
+  graph/dinic: 10 chunks
+[101/164]
+  graph/edge_vertex_connectivity: 8 chunks
+  graph/edmonds_karp: 10 chunks
+  graph/euler_path: 4 chunks
+  graph/finding-cycle: 3 chunks
+  graph/finding-negative-cycle-in-graph: 5 chunks
+  graph/fixed_length_paths: 4 chunks
+  graph/flow_with_demands: 4 chunks
+  graph/hld: 10 chunks
+  graph/hungarian-algorithm: 18 chunks
+  graph/kirchhoff-theorem: 3 chunks
+  graph/kuhn_maximum_bipartite_matching: 13 chunks
+  graph/lca: 4 chunks
+  graph/lca_farachcoltonbender: limit reached, waiting 60s...
+  graph/lca_farachcoltonbender: 5 chunks
+  graph/lca_tarjan: 4 chunks
+  graph/min_cost_flow: 7 chunks
+  graph/mpm: 3 chunks
+  graph/mst_kruskal_with_dsu: 3 chunks
+  graph/mst_prim: 10 chunks
+[121/164]
+  graph/pruefer_code: 12 chunks
+  graph/push-relabel-faster: 3 chunks
+  graph/push-relabel: 7 chunks
+  graph/rmq_linear: 4 chunks
+  graph/search-for-connected-components: 4 chunks
+  graph/second_best_mst: 7 chunks
+  graph/stoer_wagner_mincut: 7 chunks
+  graph/strong-orientation: 4 chunks
+  graph/strongly-connected-components: limit reached, waiting 60s...
+  graph/strongly-connected-components: limit reached, waiting 60s...
+  graph/strongly-connected-components: limit reached, waiting 60s...
+  graph/strongly-connected-components: limit reached, waiting 60s...
+RetryError [AI_RetryError]: Failed after 3 attempts. Last error: AI_APICallError: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 8h29m30.973894019s.
+    at createRetryError (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/default-stop-condition-YABckTKR.js:2044:53)
+    at retryWithExponentialBackoffInternal (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3889:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9821:22)
+    at async Promise.all (index 0)
+    at async execute (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9812:22)
+    at async runWithTracingChannelSpan (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/default-stop-condition-YABckTKR.js:3081:80)
+    at async runInTracingChannelSpan (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/default-stop-condition-YABckTKR.js:3353:64)
+    at async embedMany (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9703:9)
+    at async generateEmbeddings (/home/hiteshb/Desktop/contest-coach/src/lib/embeddings.ts:25:26) {
+  cause: undefined,
+  reason: 'maxRetriesExceeded',
+  errors: [
+    APICallError [AI_APICallError]: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+    * Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+    Please retry in 8h29m38.513793984s.
+        at <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:4280:11)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async postToApi (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3668:24)
+        at async postJsonToApi (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3629:127)
+        at async GoogleEmbeddingModel2.doEmbed (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/google/dist/index.js:762:58)
+        at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9835:30)
+        at async retryWithExponentialBackoffInternal (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3882:10)
+        at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9821:22)
+        at async Promise.all (index 0)
+        at async execute (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9812:22) {
+      cause: undefined,
+      url: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents',
+      requestBodyValues: [Object],
+      statusCode: 429,
+      responseHeaders: [Object],
+      responseBody: '{\n' +
+        '  "error": {\n' +
+        '    "code": 429,\n' +
+        '    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 8h29m38.513793984s.",\n' +
+        '    "status": "RESOURCE_EXHAUSTED",\n' +
+        '    "details": [\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.Help",\n' +
+        '        "links": [\n' +
+        '          {\n' +
+        '            "description": "Learn more about Gemini API quotas",\n' +
+        '            "url": "https://aistudio.google.com/docs/rate-limits"\n' +
+        '          }\n' +
+        '        ]\n' +
+        '      },\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.QuotaFailure",\n' +
+        '        "violations": [\n' +
+        '          {\n' +
+        '            "description": "Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",\n' +
+        '            "quotaMetric": "generativelanguage.googleapis.com/embed_content_free_tier_requests",\n' +
+        '            "quotaId": "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier",\n' +
+        '            "quotaDimensions": {\n' +
+        '              "location": "global",\n' +
+        '              "model": "gemini-embedding-1.0"\n' +
+        '            },\n' +
+        '            "quotaValue": "1000"\n' +
+        '          }\n' +
+        '        ]\n' +
+        '      },\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.RetryInfo",\n' +
+        '        "retryDelay": "30578s"\n' +
+        '      }\n' +
+        '    ]\n' +
+        '  }\n' +
+        '}\n',
+      isRetryable: true,
+      data: [Object],
+      Symbol(vercel.ai.error): true,
+      Symbol(vercel.ai.error.AI_APICallError): true
+    },
+    APICallError [AI_APICallError]: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+    * Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+    Please retry in 8h29m36.071751265s.
+        at <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:4280:11)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async postToApi (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3668:24)
+        at async postJsonToApi (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3629:127)
+        at async GoogleEmbeddingModel2.doEmbed (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/google/dist/index.js:762:58)
+        at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9835:30)
+        at async retryWithExponentialBackoffInternal (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3882:10)
+        at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9821:22)
+        at async Promise.all (index 0)
+        at async execute (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9812:22) {
+      cause: undefined,
+      url: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents',
+      requestBodyValues: [Object],
+      statusCode: 429,
+      responseHeaders: [Object],
+      responseBody: '{\n' +
+        '  "error": {\n' +
+        '    "code": 429,\n' +
+        '    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 8h29m36.071751265s.",\n' +
+        '    "status": "RESOURCE_EXHAUSTED",\n' +
+        '    "details": [\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.Help",\n' +
+        '        "links": [\n' +
+        '          {\n' +
+        '            "description": "Learn more about Gemini API quotas",\n' +
+        '            "url": "https://aistudio.google.com/docs/rate-limits"\n' +
+        '          }\n' +
+        '        ]\n' +
+        '      },\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.QuotaFailure",\n' +
+        '        "violations": [\n' +
+        '          {\n' +
+        '            "description": "Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",\n' +
+        '            "quotaMetric": "generativelanguage.googleapis.com/embed_content_free_tier_requests",\n' +
+        '            "quotaId": "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier",\n' +
+        '            "quotaDimensions": {\n' +
+        '              "location": "global",\n' +
+        '              "model": "gemini-embedding-1.0"\n' +
+        '            },\n' +
+        '            "quotaValue": "1000"\n' +
+        '          }\n' +
+        '        ]\n' +
+        '      },\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.RetryInfo",\n' +
+        '        "retryDelay": "30576s"\n' +
+        '      }\n' +
+        '    ]\n' +
+        '  }\n' +
+        '}\n',
+      isRetryable: true,
+      data: [Object],
+      Symbol(vercel.ai.error): true,
+      Symbol(vercel.ai.error.AI_APICallError): true
+    },
+    APICallError [AI_APICallError]: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+    * Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+    Please retry in 8h29m30.973894019s.
+        at <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:4280:11)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async postToApi (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3668:24)
+        at async postJsonToApi (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3629:127)
+        at async GoogleEmbeddingModel2.doEmbed (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/google/dist/index.js:762:58)
+        at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9835:30)
+        at async retryWithExponentialBackoffInternal (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3882:10)
+        at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9821:22)
+        at async Promise.all (index 0)
+        at async execute (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9812:22) {
+      cause: undefined,
+      url: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents',
+      requestBodyValues: [Object],
+      statusCode: 429,
+      responseHeaders: [Object],
+      responseBody: '{\n' +
+        '  "error": {\n' +
+        '    "code": 429,\n' +
+        '    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 8h29m30.973894019s.",\n' +
+        '    "status": "RESOURCE_EXHAUSTED",\n' +
+        '    "details": [\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.Help",\n' +
+        '        "links": [\n' +
+        '          {\n' +
+        '            "description": "Learn more about Gemini API quotas",\n' +
+        '            "url": "https://aistudio.google.com/docs/rate-limits"\n' +
+        '          }\n' +
+        '        ]\n' +
+        '      },\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.QuotaFailure",\n' +
+        '        "violations": [\n' +
+        '          {\n' +
+        '            "description": "Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",\n' +
+        '            "quotaMetric": "generativelanguage.googleapis.com/embed_content_free_tier_requests",\n' +
+        '            "quotaId": "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier",\n' +
+        '            "quotaDimensions": {\n' +
+        '              "location": "global",\n' +
+        '              "model": "gemini-embedding-1.0"\n' +
+        '            },\n' +
+        '            "quotaValue": "1000"\n' +
+        '          }\n' +
+        '        ]\n' +
+        '      },\n' +
+        '      {\n' +
+        '        "@type": "type.googleapis.com/google.rpc.RetryInfo",\n' +
+        '        "retryDelay": "30570s"\n' +
+        '      }\n' +
+        '    ]\n' +
+        '  }\n' +
+        '}\n',
+      isRetryable: true,
+      data: [Object],
+      Symbol(vercel.ai.error): true,
+      Symbol(vercel.ai.error.AI_APICallError): true
+    }
+  ],
+  lastError: APICallError [AI_APICallError]: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. 
+  * Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+  Please retry in 8h29m30.973894019s.
+      at <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:4280:11)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async postToApi (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3668:24)
+      at async postJsonToApi (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3629:127)
+      at async GoogleEmbeddingModel2.doEmbed (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/google/dist/index.js:762:58)
+      at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9835:30)
+      at async retryWithExponentialBackoffInternal (/home/hiteshb/Desktop/contest-coach/node_modules/@ai-sdk/provider-utils/dist/index.js:3882:10)
+      at async <anonymous> (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9821:22)
+      at async Promise.all (index 0)
+      at async execute (/home/hiteshb/Desktop/contest-coach/node_modules/ai/dist/index.js:9812:22) {
+    cause: undefined,
+    url: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents',
+    requestBodyValues: { requests: [Array] },
+    statusCode: 429,
+    responseHeaders: {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-encoding': 'gzip',
+      'content-type': 'application/json; charset=UTF-8',
+      date: 'Mon, 21 Dec 2026 23:30:29 GMT',
+      server: 'scaffolding on HTTPServer2',
+      'server-timing': 'gfet4t7; dur=943',
+      'transfer-encoding': 'chunked',
+      vary: 'Origin, X-Origin, Referer',
+      'x-content-type-options': 'nosniff',
+      'x-frame-options': 'SAMEORIGIN',
+      'x-xss-protection': '0'
+    },
+    responseBody: '{\n' +
+      '  "error": {\n' +
+      '    "code": 429,\n' +
+      '    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 1000, model: gemini-embedding-1.0, description: Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 8h29m30.973894019s.",\n' +
+      '    "status": "RESOURCE_EXHAUSTED",\n' +
+      '    "details": [\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.Help",\n' +
+      '        "links": [\n' +
+      '          {\n' +
+      '            "description": "Learn more about Gemini API quotas",\n' +
+      '            "url": "https://aistudio.google.com/docs/rate-limits"\n' +
+      '          }\n' +
+      '        ]\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.QuotaFailure",\n' +
+      '        "violations": [\n' +
+      '          {\n' +
+      '            "description": "Embed content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",\n' +
+      '            "quotaMetric": "generativelanguage.googleapis.com/embed_content_free_tier_requests",\n' +
+      '            "quotaId": "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier",\n' +
+      '            "quotaDimensions": {\n' +
+      '              "location": "global",\n' +
+      '              "model": "gemini-embedding-1.0"\n' +
+      '            },\n' +
+      '            "quotaValue": "1000"\n' +
+      '          }\n' +
+      '        ]\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "@type": "type.googleapis.com/google.rpc.RetryInfo",\n' +
+      '        "retryDelay": "30570s"\n' +
+      '      }\n' +
+      '    ]\n' +
+      '  }\n' +
+      '}\n',
+    isRetryable: true,
+    data: { error: [Object] },
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  Symbol(vercel.ai.error): true,
+  Symbol(vercel.ai.error.AI_RetryError): true
+}

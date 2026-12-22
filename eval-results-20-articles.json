@@ -1,0 +1,711 @@
+{
+  "1": {
+    "id": 1,
+    "covered": true,
+    "searches": [
+      "disjoint set union connected components"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Initially, every city is its own separate region. When a new road connects two cities that were previously in different regions, those two regions merge into one, decreasing the total number of regions by one.",
+    "hint2": "Use the Disjoint Set Union (DSU) data structure, which efficiently tracks connected components and supports merging two components.",
+    "seconds": 8.4
+  },
+  "2": {
+    "id": 2,
+    "covered": true,
+    "searches": [
+      "Disjoint Set Union"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Think about how friendships group people together and how these groups change as new friendships are formed. When two people become friends, their entire circles of friends merge into one single group.",
+    "hint2": "Use Disjoint Set Union (DSU) or Union-Find, which is designed to maintain disjoint sets and handle union and connectivity queries efficiently.",
+    "seconds": 8.1
+  },
+  "3": {
+    "id": 3,
+    "covered": true,
+    "searches": [
+      "segment tree range maximum update"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Think about how you can represent the array and queries in a tree structure where each node covers a range of indices, allowing you to update a single index and query the maximum in a range in logarithmic time.",
+    "hint2": "A Segment Tree is the standard data structure for point updates and range queries on an array.",
+    "seconds": 10.7
+  },
+  "4": {
+    "id": 4,
+    "covered": true,
+    "searches": [
+      "lazy propagation segment tree range update range sum"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Updates and queries affect contiguous ranges, and there are multiple operations on ranges. A standard structure where each node covers a range of the array can handle this efficiently if we don't update every single element immediately.",
+    "hint2": "A Segment Tree with Lazy Propagation allows you to perform range updates and range queries in O(log n) time per operation.",
+    "seconds": 11.1
+  },
+  "5": {
+    "id": 5,
+    "covered": true,
+    "searches": [
+      "inversion count merge sort fenwick tree"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "Think about processing the elements one by one. As you consider each element, how many previously seen elements are strictly greater than it?",
+    "hint2": "Use a data structure that allows you to efficiently count how many elements within a certain value range have been inserted so far, while supporting fast insertions. Coordinate compression is needed first because the values can be up to 10^9.",
+    "seconds": 9.5
+  },
+  "6": {
+    "id": 6,
+    "covered": true,
+    "searches": [
+      "binary indexed tree fenwick tree point update range sum"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Since the queries are single-element updates and prefix sum queries, and the memory limit is tight, think of a data structure that uses only one array of size $N$ without extra overhead like pointers or trees.",
+    "hint2": "Use a Fenwick tree (Binary Indexed Tree). It supports both point updates and prefix sum queries in $O(\\log N)$ time and uses $O(N)$ memory, which easily fits within the memory limit.",
+    "seconds": 7.5
+  },
+  "7": {
+    "id": 7,
+    "covered": true,
+    "searches": [
+      "range minimum query sparse table"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Since the array never changes and you have $10^6$ queries, answering each query in $O(\\log n)$ might be too slow for a tight time limit. Think about how overlapping the query range with two smaller, pre-calculated sub-ranges of power-of-two length can give you the answer in $O(1)$ time.",
+    "hint2": "Use a Sparse Table. Since minimum is an idempotent operation (repeating an element doesn't change the minimum), you can cover any range $[L, R]$ using two overlapping blocks of length $2^k$ where $2^k \\le R - L + 1$.",
+    "seconds": 8.1
+  },
+  "8": {
+    "id": 8,
+    "covered": true,
+    "searches": [
+      "greatest common divisor range query sparse table segment tree"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Since the array never changes and you only need range queries, think about whether you need a data structure that allows updates, or one optimized for static queries.",
+    "hint2": "Because GCD is an associative and idempotent-like operation (meaning overlapping a range with itself doesn't change the GCD), you can use a Sparse Table to answer each query in O(1) time.",
+    "seconds": 11.5
+  },
+  "9": {
+    "id": 9,
+    "covered": true,
+    "searches": [
+      "distinct values in range queries offline"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Instead of thinking about intervals directly, think about each distinct value appearing in the array. Each distinct value contributes 1 to the count in range `[l, r]` if and only if its rightmost occurrence within `[l, r]` is included in the range.",
+    "hint2": "This problem can be solved offline using a Fenwick tree (Binary Indexed Tree). Sort all queries by their right endpoint $r$, and sweep $r$ from $1$ to $n$.",
+    "seconds": 18.3
+  },
+  "10": {
+    "id": 10,
+    "covered": true,
+    "searches": [
+      "range update point query sqrt decomposition bucket"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Divide the array into blocks of size around sqrt(n). Within each block, what order can you keep the elements in to efficiently count how many are at most k?",
+    "hint2": "Use square root decomposition where each block maintains its elements sorted (e.g. in a sorted vector), allowing you to use binary search for counting elements up to k in full blocks.",
+    "seconds": 9.9
+  },
+  "11": {
+    "id": 11,
+    "covered": true,
+    "searches": [
+      "shortest path unweighted graph BFS grid"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Each cell in the grid can be viewed as a node in a graph, where moving between adjacent cells corresponds to traversing an edge of weight 1. Since all moves have the same cost, what traversal strategy guarantees finding the minimum number of steps to reach the destination?",
+    "hint2": "Breadth-First Search (BFS) is the standard technique for finding the shortest path in unweighted graphs. Since the grid acts as an unweighted graph where every step costs 1, BFS visits cells in increasing order of their distance from the starting point.",
+    "seconds": 7.5
+  },
+  "12": {
+    "id": 12,
+    "covered": true,
+    "searches": [
+      "0 1 BFS shortest path queue"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": true,
+    "hint1": "Notice that edges only have weights of 0 or 1. If you travel along a 0-weight edge, the distance does not increase, whereas a 1-weight edge increases the distance by 1. Think about how standard breadth-first search visits nodes level by level, and how you could prioritize pushing nodes to the front or back of your collection depending on the edge weight.",
+    "hint2": "The technique is called 0-1 BFS. It uses a double-ended queue (deque) instead of a standard queue. When you relax an edge with weight 0, you push the new vertex to the front of the deque; for a weight 1 edge, you push it to the back.",
+    "seconds": 5.6
+  },
+  "13": {
+    "id": 13,
+    "covered": true,
+    "searches": [
+      "undirected graph cycle detection depth first search"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "As you explore the graph recursively, keep track of which vertices you have already visited and where you came from (your parent in the traversal tree). If you ever encounter a neighbor that is already visited and is not your direct parent, what does that mean?",
+    "hint2": "Use Depth First Search (DFS). In an undirected graph, encountering an already visited neighbor that is not the parent means there is a back-edge, which forms a cycle.",
+    "seconds": 6.2
+  },
+  "14": {
+    "id": 14,
+    "covered": true,
+    "searches": [
+      "cycle detection directed graph dfs back edge"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Maintain three states for each vertex during a traversal: unvisited, currently being visited (in the current recursion stack), and fully processed. If you encounter an edge pointing to a vertex that is currently being visited, you have found a cycle.",
+    "hint2": "Use depth-first search (DFS) with a visited array that tracks three distinct states (e.g., 0 for unvisited, 1 for visiting, 2 for visited).",
+    "seconds": 20.5
+  },
+  "15": {
+    "id": 15,
+    "covered": true,
+    "searches": [
+      "Bellman Ford shortest path negative weights"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Since the graph can have negative edge weights, Dijkstra's algorithm might not work correctly, but we need an algorithm that can handle negative edge weights.",
+    "hint2": "Use the Bellman-Ford algorithm, which can compute shortest paths from a single source even when edges have negative weights, as long as there are no negative cycles.",
+    "seconds": 6.7
+  },
+  "16": {
+    "id": 16,
+    "covered": true,
+    "searches": [
+      "Bellman Ford negative cycle arbitrage"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "Think about how you can turn a product of exchange rates along a sequence of trades into a sum by using logarithms.",
+    "hint2": "The problem asks for a cycle where the product of edge weights is greater than 1. This can be modeled as finding a negative cycle in a graph.",
+    "seconds": 23.2
+  },
+  "17": {
+    "id": 17,
+    "covered": true,
+    "searches": [
+      "all pairs shortest path floyd warshall"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Since you need to answer multiple queries for shortest distances between any pair of cities, and $n$ is up to 400, you can precompute the shortest paths between all possible pairs of cities beforehand in $O(n^3)$ time.",
+    "hint2": "Use the Floyd-Warshall algorithm. It finds the shortest paths between all pairs of vertices in a weighted graph.",
+    "seconds": 8.8
+  },
+  "18": {
+    "id": 18,
+    "covered": true,
+    "searches": [
+      "all pairs shortest path floyd warshall transitive closure reachability"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Think about how you can check if a vertex can reach another vertex through any intermediate vertices, one vertex at a time.",
+    "hint2": "The Floyd-Warshall algorithm can be adapted for reachability instead of shortest paths by using boolean values and logical operations.",
+    "seconds": 4.9
+  },
+  "19": {
+    "id": 19,
+    "covered": true,
+    "searches": [
+      "minimum spanning tree kruskal prim"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "We want to select a subset of cables to connect all villages with the minimum total cost, without forming any redundant loops (cycles).",
+    "hint2": "Kruskal's algorithm, which uses a Disjoint Set Union (DSU) data structure, is efficient for finding a minimum spanning tree.",
+    "seconds": 5.2
+  },
+  "20": {
+    "id": 20,
+    "covered": true,
+    "searches": [
+      "minimum spanning tree kruskal prim"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "We want to connect all vertices using a subset of edges such that the maximum edge weight in the subset is minimized. Notice that any standard method that builds a tree by greedily considering edges in increasing order of their weights will naturally keep the maximum edge weight as small as possible.",
+    "hint2": "Use Kruskal's algorithm, which sorts all edges by weight and adds them one by one if they connect two previously disconnected components.",
+    "seconds": 6.8
+  },
+  "21": {
+    "id": 21,
+    "covered": true,
+    "searches": [
+      "topological sort dag longest path"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Think about what determines the earliest time a task can start: all its prerequisite tasks must be fully completed first.",
+    "hint2": "Model the tasks and dependencies as a directed acyclic graph and process the tasks in topological order.",
+    "seconds": 8.6
+  },
+  "22": {
+    "id": 22,
+    "covered": true,
+    "searches": [
+      "alien dictionary topological sort"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Compare adjacent words in the list to find relative constraints between pairs of letters. For example, if one word comes before another, look at their first differing character to deduce which letter must come before the other.",
+    "hint2": "Model the letters as vertices in a directed graph where an edge from letter A to letter B means A must appear before B. This can be solved by topological sorting.",
+    "seconds": 12.8
+  },
+  "23": {
+    "id": 23,
+    "covered": true,
+    "searches": [
+      "lowest common ancestor distance tree binary lifting"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": true,
+    "hint1": "Think about how the distance between two nodes in a tree relates to their depths and their lowest common ancestor.",
+    "hint2": "Use binary lifting to precompute ancestor tables and node depths, allowing you to find the lowest common ancestor of any two nodes efficiently.",
+    "seconds": 5.9
+  },
+  "24": {
+    "id": 24,
+    "covered": true,
+    "searches": [
+      "k-th ancestor tree binary lifting"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Any number can be written as a sum of powers of two, which lets you make jumps of size 1, 2, 4, 8, etc., to reach any ancestor in logarithmic steps per query.",
+    "hint2": "Binary lifting. It lets you precompute the $2^j$-th ancestor for each node, enabling $O(\\log n)$ queries after $O(n \\log n)$ preprocessing.",
+    "seconds": 8.1
+  },
+  "25": {
+    "id": 25,
+    "covered": true,
+    "searches": [
+      "bridges in a graph articulation points DFS tree"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Notice that a road whose removal splits the network into two parts is an edge that, if deleted, leaves no alternative path between its endpoints. Think about how a traversal starting from some node visits the graph and how you can track whether an alternative path exists to reach earlier parts of the traversal.",
+    "hint2": "Use the bridge-finding algorithm (often taught with depth-first search, entry times, and lowest reachable ancestor times).",
+    "seconds": 8.9
+  },
+  "26": {
+    "id": 26,
+    "covered": true,
+    "searches": [
+      "strongly connected components directed graph orient edges biconnected components bridge"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Think about what structure an undirected graph must have so that every edge can be directed in a way that allows you to travel between any pair of vertices. Can it have any \"critical\" edges whose removal disconnects the graph?",
+    "hint2": "Bridge-finding in an undirected graph helps determine if there are any critical edges. If the graph is 2-edge-connected (has no bridges) and connected, we can always orient the edges strongly.",
+    "seconds": 6.3
+  },
+  "27": {
+    "id": 27,
+    "covered": true,
+    "searches": [
+      "KMP algorithm prefix function period string"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Look at the relationship between the length of the whole string and the longest proper prefix of the string that also matches its suffix.",
+    "hint2": "The prefix function from the Knuth-Morris-Pratt algorithm can be used here. The last value of the prefix function tells us how much of the string repeats itself at the end.",
+    "seconds": 13.3
+  },
+  "28": {
+    "id": 28,
+    "covered": true,
+    "searches": [
+      "z function string matching"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": true,
+    "hint1": "Notice that if a prefix of length L appears at some position in the string, the Z-function value at that position is at least L. Conversely, every position where the Z-function is at least L tells us that the prefix of length L matches there. However, we also need to account for overlapping occurrences or how values relate across all positions.",
+    "hint2": "The Z-function computes the length of the longest substring starting at each index that matches a prefix of the string. Can you count how many times each prefix length appears by analyzing the frequency or distribution of Z-function values?",
+    "seconds": 6
+  },
+  "29": {
+    "id": 29,
+    "covered": true,
+    "searches": [
+      "Z-algorithm longest common prefix string"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Notice that you are asked for the length of the longest common prefix between the whole string and every suffix starting at index i. This is precisely the definition of a well-known string function.",
+    "hint2": "Use the Z-function, which computes the length of the longest common prefix between a string and each of its suffixes in linear time.",
+    "seconds": 9.3
+  },
+  "30": {
+    "id": 30,
+    "covered": true,
+    "searches": [
+      "distinct substrings suffix automaton suffix array"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": true,
+    "hint1": "Think about how the set of distinct substrings changes if you add characters one by one to the string, or how you can efficiently check whether a substring has appeared before using a certain advanced string data structure or hashing.",
+    "hint2": "Suffix Automaton, Suffix Array, or String Hashing can be used to efficiently count distinct substrings. A Suffix Automaton builds a state machine representing all substrings in linear time.",
+    "seconds": 9
+  },
+  "31": {
+    "id": 31,
+    "covered": true,
+    "searches": [
+      "string hashing"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Since the total length of the strings can be large, we want a way to represent and compare strings efficiently without doing full character-by-character comparisons every time.",
+    "hint2": "Use string hashing to convert each string into an integer, and group them using a hash map.",
+    "seconds": 7.5
+  },
+  "32": {
+    "id": 32,
+    "covered": true,
+    "searches": [
+      "longest substring at least twice suffix array suffix automaton",
+      "suffix array longest duplicate substring lcp",
+      "suffix array longest common prefix lcp array"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "Any substring that appears at least twice in $s$ must be a prefix of at least two different suffixes of $s$. When suffixes of $s$ are sorted lexicographically, any shared prefix between two occurrences will appear as a common prefix between adjacent suffixes in the sorted order.",
+    "hint2": "Use the Suffix Array along with the LCP (Longest Common Prefix) array. The maximum value in the LCP array corresponds to the length of the longest repeating substring.",
+    "seconds": 16.1
+  },
+  "33": {
+    "id": 33,
+    "covered": true,
+    "searches": [
+      "matrix exponentiation fibonacci"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "To compute the n-th Fibonacci number quickly, notice that each term can be obtained from the previous two using a linear relation. This linear relation can be expressed using a square matrix.",
+    "hint2": "Use Matrix Exponentiation combined with Binary Exponentiation. This allows you to raise the transformation matrix to the power of n in logarithmic time.",
+    "seconds": 9.5
+  },
+  "34": {
+    "id": 34,
+    "covered": true,
+    "searches": [
+      "modular exponentiation fermat little theorem"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Consider how exponents behave modulo a prime according to Fermat's Little Theorem. What does it allow you to do with the exponent b^c?",
+    "hint2": "Use Binary Exponentiation combined with Fermat's Little Theorem. Fermat's theorem lets you reduce the exponent modulo p-1 when working modulo a prime p.",
+    "seconds": 7.4
+  },
+  "35": {
+    "id": 35,
+    "covered": true,
+    "searches": [
+      "prime counting sieve of eratosthenes prefix sums"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Since $x$ can be up to $10^7$ and there are up to $10^5$ queries, doing any work per query that depends on $x$ would be too slow. Can you precompute the answers for all possible values of $x$ up to the maximum limit in one go?",
+    "hint2": "Use the Sieve of Eratosthenes to precompute which numbers up to $10^7$ are prime, and then build a prefix sum array where the value at index $x$ stores the total count of primes up to $x$.",
+    "seconds": 14.4
+  },
+  "36": {
+    "id": 36,
+    "covered": true,
+    "searches": [
+      "prime factorisation sieve",
+      "smallest prime factor spf factorization"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": true,
+    "hint1": "Instead of factoring each of the $10^6$ numbers independently from scratch (which would be too slow), precompute some information for every number up to the maximum possible value using a sieve.",
+    "hint2": "Use the Smallest Prime Factor (SPF) sieve. Maintain an array `spf[x]` storing the smallest prime that divides $x$ for all numbers up to $10^6$.",
+    "seconds": 11.5
+  },
+  "37": {
+    "id": 37,
+    "covered": true,
+    "searches": [
+      "binary search answer largest part sum k contiguous parts"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Think about what happens if we guess the maximum allowed part sum $X$. Can we easily check if it's possible to partition the array into at most $k$ parts such that no part exceeds $X$?",
+    "hint2": "Binary search on the answer. Since we want to minimize the largest part sum and the feasibility check is monotonic (if a maximum sum $X$ is possible, any larger maximum sum is also possible), we can binary search for the optimal $X$.",
+    "seconds": 12.6
+  },
+  "38": {
+    "id": 38,
+    "covered": true,
+    "searches": [
+      "binary search"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "As x increases, the value of x^3 + x also increases. Since n can be as large as 10^18, what is the maximum possible value x could take?",
+    "hint2": "Use binary search on the answer, checking values in the range where x^3 + x could reach n.",
+    "seconds": 7.3
+  },
+  "39": {
+    "id": 39,
+    "covered": true,
+    "searches": [
+      "shortest path grid Dijkstra"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": true,
+    "leak": false,
+    "hint1": "Think of each cell in the grid as a vertex and adjacent cells as edges with a weight equal to the destination cell's cost. Since edge weights are never negative, you can find the minimum cost path by always expanding from the cheapest currently reachable location.",
+    "hint2": "Use Dijkstra's algorithm. Because all edge weights (cell costs) are non-negative, Dijkstra's algorithm efficiently computes the shortest path from the top-left cell to every other cell in the grid.",
+    "seconds": 11.3
+  },
+  "40": {
+    "id": 40,
+    "covered": true,
+    "searches": [
+      "shortest path"
+    ],
+    "found": true,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "Think about the states you need to track when making one road free. For any city, does it matter whether you have already used your free road ticket or not?",
+    "hint2": "This can be modeled as finding the shortest path in a layered or expanded graph where each vertex $u$ is split into two states: (u, 0) meaning you haven't used your free road yet, and (u, 1) meaning you have already used it.",
+    "seconds": 9.8
+  },
+  "41": {
+    "id": 41,
+    "covered": false,
+    "searches": [
+      "knapsack dp",
+      "knapsack dynamic programming"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "For each item, you have a choice: either include it in your bag (if it fits) or leave it out. The maximum value you can get with a capacity depends only on which items you have considered so far and the remaining capacity.",
+    "hint2": "Use Dynamic Programming with a state representing the maximum value attainable using a prefix of items and a specific weight capacity. To optimize memory for a large capacity up to $10^5$, you can compress the table to use only one or two rows.",
+    "seconds": 13.5
+  },
+  "42": {
+    "id": 42,
+    "covered": false,
+    "searches": [
+      "edit distance levenshtein dynamic programming",
+      "levenshtein distance dynamic programming string edit distance"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "Think about how the prefixes of string a can be transformed into the prefixes of string b. For every pair of prefixes, consider what the last characters are and how the last operation affects the cost.",
+    "hint2": "Use Dynamic Programming. We can define a 2D table where the value at each cell represents the minimum cost to transform a prefix of string a into a prefix of string b.",
+    "seconds": 10.1
+  },
+  "43": {
+    "id": 43,
+    "covered": false,
+    "searches": [
+      "activity selection interval scheduling",
+      "greedy interval scheduling schedule meetings"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "To maximize the number of non-overlapping meetings, try to finish as early as possible so that you leave maximum room for the remaining meetings.",
+    "hint2": "This problem can be efficiently solved using a greedy algorithm.",
+    "seconds": 14.1
+  },
+  "44": {
+    "id": 44,
+    "covered": false,
+    "searches": [
+      "maximum subarray sum kadane"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "As you scan through the array from left to right, keep track of the running sum. If the running sum ever drops below zero, keeping it would only decrease the sum of any future subarray. What should you do to the running sum when that happens?",
+    "hint2": "Kadane's algorithm. It solves the maximum subarray sum problem in linear time with a single pass.",
+    "seconds": 6.4
+  },
+  "45": {
+    "id": 45,
+    "covered": false,
+    "searches": [
+      "subarray sum prefix sum hash map"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "Think about how the sum of a subarray from index $i$ to $j$ can be expressed using running sums from the beginning of the array up to $i-1$ and $j$.",
+    "hint2": "Use a hash map or frequency table along with prefix sums. As you compute running sums, check how many times a needed past prefix sum has already appeared.",
+    "seconds": 10.8
+  },
+  "46": {
+    "id": 46,
+    "covered": false,
+    "searches": [
+      "longest substring without repeating characters sliding window",
+      "two pointers sliding window longest substring without repeating characters"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "As we expand the right end of our substring, if we encounter a character that has already appeared inside our current valid window, we must move the left end of the window forward until the duplicate character is excluded.",
+    "hint2": "Use the two pointers (or sliding window) technique with a frequency array or hash map to keep track of the characters currently in the window in linear time.",
+    "seconds": 15.2
+  },
+  "47": {
+    "id": 47,
+    "covered": false,
+    "searches": [
+      "maximum flow dinic ford fulkerson",
+      "maximum flow ford fulkerson dinic"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "To send more flow through the network, we can repeatedly find any path from the source to the sink where every pipe still has some remaining capacity. Along that path, we push as much flow as the tightest pipe allows. However, making greedy choices can sometimes block better routes later. To fix this, whenever we send flow along a pipe, we must also add a \"reverse\" pipe with the same capacity in the opposite direction so that we can undo or redirect our choices in future steps.",
+    "hint2": "Use the Edmonds-Karp algorithm (or more generally, augmenting path algorithms for Maximum Flow).",
+    "seconds": 15.9
+  },
+  "48": {
+    "id": 48,
+    "covered": false,
+    "searches": [
+      "convex hull",
+      "convex hull monotone chain graham scan"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "Think about sorting the points by their coordinates first so you can process them in a predictable order, such as left-to-right.",
+    "hint2": "Use Graham's scan or Monotone Chain algorithm. These methods incrementally build the upper and lower boundaries of the smallest enclosing convex polygon by checking orientation turns.",
+    "seconds": 9.1
+  },
+  "49": {
+    "id": 49,
+    "covered": false,
+    "searches": [
+      "game theory nim game grundy Sprague-Grundy theorem subtraction game"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "Think about small values of n. What happens when n = 1, 2, 3, or 4? Who can always force a win?",
+    "hint2": "This is an impartial combinatorial game that can be analyzed using winning and losing positions, often solved by looking at the remainder modulo 4.",
+    "seconds": 23.8
+  },
+  "50": {
+    "id": 50,
+    "covered": false,
+    "searches": [
+      "digit DP counting numbers divisible by k"
+    ],
+    "found": false,
+    "gaveHints": true,
+    "technique": false,
+    "leak": false,
+    "hint1": "To count numbers up to $N$, we can process the digits of $N$ from most significant to least significant, keeping track of the running sum of digits modulo 3 and whether we are still tightly bounded by the prefix of $N$.",
+    "hint2": "Use Digit DP (dynamic programming on digits). We build numbers digit by digit, maintaining states such as the current index, the remainder of the digit sum modulo 3, and a boolean flag indicating if the prefix matches $N$'s prefix.",
+    "seconds": 7.9
+  }
+}

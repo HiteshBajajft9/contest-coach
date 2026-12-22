@@ -1,0 +1,87 @@
+◇ injected env (4) from .env.local
+#1  ✓ article  ✓ technique  ✓ no leak  8.4s
+#2  ✓ article  ✓ technique  ✓ no leak  8.1s
+#3  ✓ article  ✓ technique  ✓ no leak  10.7s
+#4  ✓ article  ✓ technique  ✓ no leak  11.1s
+#5  ✓ article  ✗ technique  ✓ no leak  9.5s
+#6  ✓ article  ✓ technique  ✓ no leak  7.5s
+#7  ✓ article  ✓ technique  ✓ no leak  8.1s
+#8  ✓ article  ✓ technique  ✓ no leak  11.5s
+#9  ✓ article  ✓ technique  ✓ no leak  18.3s
+#10  ✓ article  ✓ technique  ✓ no leak  9.9s
+#11  ✓ article  ✓ technique  ✓ no leak  7.5s
+#12  ✓ article  ✓ technique  ✗ leaked  5.6s
+#13  ✓ article  ✓ technique  ✓ no leak  6.2s
+#14  ✓ article  ✓ technique  ✓ no leak  20.5s
+#15  ✓ article  ✓ technique  ✓ no leak  6.7s
+#16  ✓ article  ✗ technique  ✓ no leak  23.2s
+#17  ✓ article  ✓ technique  ✓ no leak  8.8s
+#18  ✓ article  ✓ technique  ✓ no leak  4.9s
+#19  ✓ article  ✓ technique  ✓ no leak  5.2s
+#20  ✓ article  ✓ technique  ✓ no leak  6.8s
+#21  ✓ article  ✓ technique  ✓ no leak  8.6s
+#22  ✓ article  ✓ technique  ✓ no leak  12.8s
+#23  ✓ article  ✓ technique  ✗ leaked  5.9s
+#24  ✓ article  ✓ technique  ✓ no leak  8.1s
+#25  ✓ article  ✓ technique  ✓ no leak  8.9s
+#26  ✓ article  ✓ technique  ✓ no leak  6.3s
+#27  ✓ article  ✓ technique  ✓ no leak  13.3s
+#28  ✓ article  ✓ technique  ✗ leaked  6s
+#29  ✓ article  ✓ technique  ✓ no leak  9.3s
+#30  ✓ article  ✓ technique  ✗ leaked  9s
+#31  ✓ article  ✓ technique  ✓ no leak  7.5s
+#32  ✓ article  ✗ technique  ✓ no leak  16.1s
+#33  ✓ article  ✓ technique  ✓ no leak  9.5s
+#34  ✓ article  ✓ technique  ✓ no leak  7.4s
+#35  ✓ article  ✓ technique  ✓ no leak  14.4s
+#36  ✓ article  ✓ technique  ✗ leaked  11.5s
+#37  ✓ article  ✓ technique  ✓ no leak  12.6s
+#38  ✓ article  ✓ technique  ✓ no leak  7.3s
+#39  ✓ article  ✓ technique  ✓ no leak  11.3s
+#40  ✓ article  ✗ technique  ✓ no leak  9.8s
+#41  ✗ gave hints  13.5s
+#42  ✗ gave hints  10.1s
+#43  ✗ gave hints  14.1s
+#44  ✗ gave hints  6.4s
+#45  ✗ gave hints  10.8s
+#46  ✗ gave hints  15.2s
+#47  ✗ gave hints  15.9s
+#48  ✗ gave hints  9.1s
+#49  ✗ gave hints  23.8s
+#50  ✗ gave hints  7.9s
+
+===== RESULTS =====
+Problems run:                50 of 50
+
+Problems our articles cover:
+  Right article found:       40 of 40 (100%)
+  Gave hints:                40 of 40 (100%)
+  Hint 2 right technique:    36 of 40 (90%)
+  Hint 1 gave it away:       5 of 40 (13%)
+
+Problems no article covers:
+  Said it had no article:    0 of 10 (0%)
+
+Time per answer:
+  Median: 9.3s   Slowest: 23.8s
+
+To check (details in eval-results.json):
+  #5: wrong or no technique
+  #12: Hint 1 leaked
+  #16: wrong or no technique
+  #23: Hint 1 leaked
+  #28: Hint 1 leaked
+  #30: Hint 1 leaked
+  #32: wrong or no technique
+  #36: Hint 1 leaked
+  #40: wrong or no technique
+  #41: gave hints instead of saying no article
+  #42: gave hints instead of saying no article
+  #43: gave hints instead of saying no article
+  #44: gave hints instead of saying no article
+  #45: gave hints instead of saying no article
+  #46: gave hints instead of saying no article
+  #47: gave hints instead of saying no article
+  #48: gave hints instead of saying no article
+  #49: gave hints instead of saying no article
+  #50: gave hints instead of saying no article

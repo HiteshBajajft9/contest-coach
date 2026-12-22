@@ -115,3 +115,205 @@ SEARCH: binary search
    0.71 Binary search > Search on arbitrary predicate
  POST /api/chat 200 in 12.0s (next.js: 49ms, proxy.ts: 11ms, application-code: 11.9s)
  POST /api/chat 200 in 3.3s (next.js: 4ms, proxy.ts: 490ms, application-code: 2.8s)
+✓ Compiled in 2.1s
+ GET /chat 200 in 1859ms (next.js: 226ms, proxy.ts: 1505ms, application-code: 128ms)
+✓ Compiled in 1219ms
+✓ Compiled in 401ms
+ GET /chat 200 in 359ms (next.js: 273ms, proxy.ts: 11ms, application-code: 75ms)
+✓ Compiled in 384ms
+✓ Compiled in 153ms
+ GET /chat 200 in 127ms (next.js: 69ms, proxy.ts: 9ms, application-code: 48ms)
+✓ Compiled in 913ms
+ GET /chat 200 in 100ms (next.js: 36ms, proxy.ts: 11ms, application-code: 53ms)
+ GET / 200 in 411ms (next.js: 215ms, proxy.ts: 7ms, application-code: 189ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+✓ Compiled in 350ms
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] ./src/app/chat/page.tsx:9:1
+Error: Export SourceChips doesn't exist in target module
+   7 | import { useChat } from "@ai-sdk/react";
+   8 | import { BookOpenIcon, ChartColumnIcon, LightbulbIcon } from "lucide-react";
+>  9 | import { HintCard, SourceChips } from "@/components/hint-card";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import { CodeforcesCard } from "@/components/codeforces-card";
+  11 |
+  12 | import {
+
+The export SourceChips was not found in module [project]/src/components/hint-card.tsx [app-client] (ecmascript).
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/chat/page.tsx [Client Component Browser]
+    ./src/app/chat/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/chat/page.tsx [Client Component SSR]
+    ./src/app/chat/page.tsx [Server Component] 
+[browser] ./src/app/chat/page.tsx:9:1
+Error: Export SourceChips doesn't exist in target module
+   7 | import { useChat } from "@ai-sdk/react";
+   8 | import { BookOpenIcon, ChartColumnIcon, LightbulbIcon } from "lucide-react";
+>  9 | import { HintCard, SourceChips } from "@/components/hint-card";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import { CodeforcesCard } from "@/components/codeforces-card";
+  11 |
+  12 | import {
+
+The export SourceChips was not found in module [project]/src/components/hint-card.tsx [app-ssr] (ecmascript).
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/chat/page.tsx [Client Component Browser]
+    ./src/app/chat/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/chat/page.tsx [Client Component SSR]
+    ./src/app/chat/page.tsx [Server Component] 
+[browser] ./src/app/chat/page.tsx:9:1
+Error: Export SourceChips doesn't exist in target module
+   7 | import { useChat } from "@ai-sdk/react";
+   8 | import { BookOpenIcon, ChartColumnIcon, LightbulbIcon } from "lucide-react";
+>  9 | import { HintCard, SourceChips } from "@/components/hint-card";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import { CodeforcesCard } from "@/components/codeforces-card";
+  11 |
+  12 | import {
+
+The export SourceChips was not found in module [project]/src/components/hint-card.tsx [app-client] (ecmascript).
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/chat/page.tsx [Client Component Browser]
+    ./src/app/chat/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/chat/page.tsx [Client Component SSR]
+    ./src/app/chat/page.tsx [Server Component] 
+[browser] ./src/app/chat/page.tsx:9:1
+Error: Export SourceChips doesn't exist in target module
+   7 | import { useChat } from "@ai-sdk/react";
+   8 | import { BookOpenIcon, ChartColumnIcon, LightbulbIcon } from "lucide-react";
+>  9 | import { HintCard, SourceChips } from "@/components/hint-card";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | import { CodeforcesCard } from "@/components/codeforces-card";
+  11 |
+  12 | import {
+
+The export SourceChips was not found in module [project]/src/components/hint-card.tsx [app-ssr] (ecmascript).
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/chat/page.tsx [Client Component Browser]
+    ./src/app/chat/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/chat/page.tsx [Client Component SSR]
+    ./src/app/chat/page.tsx [Server Component] 
+ GET /chat 200 in 327ms (next.js: 20ms, proxy.ts: 13ms, application-code: 294ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+SEARCH: longest increasing subsequence
+   0.64 Segment Tree > Saving the entire subarrays in each vertex
+   0.63 Binary search > Implementation
+   0.63 Segment Tree > Saving the entire subarrays in each vertex
+   0.63 Segment Tree > More complex queries
+   0.62 Segment Tree > Saving the entire subarrays in each vertex
+[browser] Encountered two children with the same key, `https://cp-algorithms.com/data_structures/segment_tree.htmlSaving the entire subarrays in each vertex`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+[browser] Encountered two children with the same key, `https://cp-algorithms.com/data_structures/segment_tree.htmlSaving the entire subarrays in each vertex`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+SEARCH: longest increasing subsequence
+   0.64 Segment Tree > Saving the entire subarrays in each vertex
+   0.63 Binary search > Implementation
+   0.63 Segment Tree > Saving the entire subarrays in each vertex
+   0.63 Segment Tree > Saving the entire subarrays in each vertex
+   0.63 Segment Tree > More complex queries
+[browser] Encountered two children with the same key, `https://cp-algorithms.com/data_structures/segment_tree.htmlSaving the entire subarrays in each vertex`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+[browser] Encountered two children with the same key, `https://cp-algorithms.com/data_structures/segment_tree.htmlSaving the entire subarrays in each vertex`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+ POST /api/chat 200 in 9.4s (next.js: 27ms, proxy.ts: 972ms, application-code: 8.4s)
+ POST /api/chat 200 in 10.4s (next.js: 4ms, proxy.ts: 10ms, application-code: 10.4s)
+✓ Compiled in 354ms
+ GET /chat 200 in 159ms (next.js: 40ms, proxy.ts: 11ms, application-code: 108ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+SEARCH: lazy propagation segment tree
+   0.80 Segment Tree > Range updates (Lazy Propagation)
+   0.80 Segment Tree > Range updates (Lazy Propagation)
+   0.79 Segment Tree > Range updates (Lazy Propagation)
+   0.78 Segment Tree > Range updates (Lazy Propagation)
+   0.75 Segment Tree > Dynamic segment tree
+ POST /api/chat 200 in 9.8s (next.js: 6ms, proxy.ts: 13ms, application-code: 9.7s)
+✓ Compiled in 495ms
+SEARCH: ternary search
+   0.69 Binary search > Search with powers of 2
+   0.69 Binary search > Search on arbitrary predicate
+   0.69 Binary search > Continuous search
+   0.69 Binary search > Search in sorted arrays
+   0.68 Binary search > Binary Search
+ POST /api/chat 200 in 7.9s (next.js: 4ms, proxy.ts: 9ms, application-code: 7.9s)
+SEARCH: ternary search
+ GET /chat 200 in 152ms (next.js: 30ms, proxy.ts: 9ms, application-code: 112ms)
+   0.69 Binary search > Search with powers of 2
+   0.69 Binary search > Search on arbitrary predicate
+   0.69 Binary search > Continuous search
+   0.69 Binary search > Search in sorted arrays
+   0.68 Binary search > Binary Search
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+ POST /api/chat 200 in 5.7s (next.js: 20ms, proxy.ts: 12ms, application-code: 5.7s)
+✓ Compiled in 645ms
+ GET /chat 200 in 140ms (next.js: 39ms, proxy.ts: 9ms, application-code: 92ms)
+ GET /chat 200 in 126ms (next.js: 19ms, proxy.ts: 17ms, application-code: 90ms)
+ GET /chat 200 in 116ms (next.js: 16ms, proxy.ts: 13ms, application-code: 87ms)
+ GET /chat?r=1797894785590 200 in 148ms (next.js: 12ms, proxy.ts: 8ms, application-code: 127ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+SEARCH: ternary search
+   0.69 Binary search > Search with powers of 2
+   0.69 Binary search > Search on arbitrary predicate
+   0.69 Binary search > Continuous search
+   0.69 Binary search > Search in sorted arrays
+   0.68 Binary search > Binary Search
+ POST /api/chat 200 in 7.4s (next.js: 7ms, proxy.ts: 11ms, application-code: 7.4s)
+SEARCH: ternary search
+   0.69 Binary search > Search with powers of 2
+   0.69 Binary search > Search on arbitrary predicate
+   0.69 Binary search > Continuous search
+   0.69 Binary search > Search in sorted arrays
+   0.68 Binary search > Binary Search
+ POST /api/chat 200 in 10.1s (next.js: 8ms, proxy.ts: 13ms, application-code: 10.0s)
+✓ Compiled in 204ms
+ GET /chat 200 in 617ms (next.js: 28ms, proxy.ts: 477ms, application-code: 113ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+SEARCH: lazy propagation segment tree
+   0.80 Segment Tree > Range updates (Lazy Propagation)
+   0.80 Segment Tree > Range updates (Lazy Propagation)
+   0.79 Segment Tree > Range updates (Lazy Propagation)
+   0.78 Segment Tree > Range updates (Lazy Propagation)
+   0.75 Segment Tree > Dynamic segment tree
+ POST /api/chat 200 in 6.4s (next.js: 4ms, proxy.ts: 11ms, application-code: 6.4s)
+ POST /chat 200 in 106ms (next.js: 11ms, proxy.ts: 10ms, application-code: 84ms)
+  └─ ƒ invalidateCacheAction() in 9ms node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js
+ GET / 200 in 72ms (next.js: 13ms, proxy.ts: 6ms, application-code: 53ms)
+ GET / 200 in 65ms (next.js: 7ms, proxy.ts: 10ms, application-code: 47ms)
+[browser] Failed to fetch RSC payload for http://localhost:3000/chat. Falling back to browser navigation. TypeError: Failed to fetch
+ GET /chat 200 in 127ms (next.js: 11ms, proxy.ts: 9ms, application-code: 107ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+ GET / 200 in 109ms (next.js: 6ms, proxy.ts: 11ms, application-code: 92ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+✓ Compiled in 180ms
+✓ Compiled in 941ms
+ GET / 200 in 151ms (next.js: 52ms, proxy.ts: 8ms, application-code: 90ms)
+✓ Compiled in 119ms
+✓ Compiled in 143ms
+ GET / 200 in 881ms (next.js: 16ms, proxy.ts: 768ms, application-code: 97ms)
+ GET / 200 in 263ms (next.js: 5ms, proxy.ts: 8ms, application-code: 250ms)
+ GET / 200 in 149ms (next.js: 4ms, proxy.ts: 5ms, application-code: 139ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+ GET / 200 in 130ms (next.js: 4ms, proxy.ts: 6ms, application-code: 121ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+ GET / 200 in 134ms (next.js: 3ms, proxy.ts: 5ms, application-code: 126ms)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://magical-weevil-6400.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:40:1032)
+ POST / 200 in 1951ms (next.js: 73ms, proxy.ts: 1723ms, application-code: 155ms)
+  └─ ƒ invalidateCacheAction() in 7ms node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js
+ GET / 200 in 99ms (next.js: 8ms, proxy.ts: 13ms, application-code: 79ms)
+ GET / 200 in 103ms (next.js: 6ms, proxy.ts: 7ms, application-code: 90ms)
+✓ Compiled in 505ms
