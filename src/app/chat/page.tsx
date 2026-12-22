@@ -52,6 +52,15 @@ const EXAMPLES = [
   },
 ];
 
+function hasVisibleContent(message: ChatMessage) {
+  return message.parts.some(
+    (p) =>
+      (p.type === "text" && p.text.trim() !== "") ||
+      (p.type === "tool-showHints" && p.state === "output-available" && p.output.accepted) ||
+      (p.type === "tool-analyzeCodeforces" && p.state === "output-available"),
+  );
+}
+
 export default function RAGChatBot() {
     const [input, setInput] = useState("");
     const { messages, sendMessage, status, stop } = useChat<ChatMessage>();
@@ -109,8 +118,8 @@ export default function RAGChatBot() {
                                             return <CodeforcesCard key={`${message.id}-${index}`} {...part.output} />;
                                         }
                                         case "tool-showHints": {
-                                        // Wait until all 4 fields have arrived
-                                        if (part.state !== "input-available" && part.state !== "output-available") return null;
+                                        // Show only the hints that passed the Hint 1 check
+                                        if (part.state !== "output-available" || !part.output.accepted) return null;
 
                                         // Wait until the answer has finished: only then do we know if hints are coming
                                         const isLatest = message.id === messages.at(-1)?.id;
@@ -178,6 +187,12 @@ export default function RAGChatBot() {
                                         }
                                         return <SourceChips key={`${message.id}-${index}`} label="Sections searched" sources={part.output} />;
                                     })}
+                                    {/* An empty reply (like #52): tell the user instead of showing nothing */}
+                                    {message.role === "assistant" &&
+                                    !hasVisibleContent(message) &&
+                                    !(message.id === messages.at(-1)?.id && isBusy) && (
+                                        <p className="text-sm text-muted-foreground">Something went wrong. Please ask again.</p>
+                                    )}
                                 </div>
                             ))
                         }

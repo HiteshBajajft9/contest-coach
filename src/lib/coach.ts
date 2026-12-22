@@ -1,11 +1,14 @@
 // Everything that defines the coach: its tools, its prompt and its settings.
 // Used by the chat (src/app/api/chat/route.ts) AND the test (scripts/eval.ts),
 // so the test always checks exactly what users get.
-import { tool, stepCountIs, hasToolCall } from "ai";
+import { tool, stepCountIs, type ModelMessage, type StopCondition } from "ai";
 import { google } from "@ai-sdk/google";
 import { z } from "zod";
 import { searchChunks } from "@/lib/search-chunks";
 import { analyzeSubmissions, fetchSubmissions } from "@/lib/codeforces";
+import { findLeaks } from "@/lib/hint-check";
+
+const MAX_HINT_REWRITES = 2;
 
 // Print searches only on your laptop (npm run dev), not on the live site or in the test
 const LOG_SEARCHES = process.env.NODE_ENV === "development";
@@ -51,6 +54,11 @@ export const tools = {
         .describe(
           "true if an article returned by searchArticles explains a technique that solves this problem. false if no article covers it and the hints come from general knowledge."
         ),
+      technique: z
+        .string()
+        .describe(
+          "The name of the technique or data structure that solves the problem, for example \"Dijkstra's algorithm\". Used to check Hint 1."
+        ),
       hint1: z
         .string()
         .describe(
@@ -70,8 +78,21 @@ export const tools = {
           "Full explanation in markdown: idea, steps, time complexity, and C++ code from the articles if available."
         ),
     }),
-    // Nothing to run on the server: the page does the showing.
-    execute: async () => "The hints are shown to the user.",
+    // Check Hint 1 in code. If it gives the technique away, send it back to be rewritten.
+    execute: async ({ hint1, technique }, { messages }) => {
+      const turn = currentTurn(messages);
+      const leaks = findLeaks(hint1, technique, userText(turn));
+      const rewritesSoFar = countShowHintsResults(turn);
+
+      // Accept if clean, or after 2 rewrites so the user still gets an answer
+      if (leaks.length === 0 || rewritesSoFar >= MAX_HINT_REWRITES) {
+        return { accepted: true as const };
+      }
+      return {
+        accepted: false as const,
+        problem: `Hint 1 gives the technique away: it contains ${leaks.map((w) => `"${w}"`).join(", ")}. Call showHints again with Hint 1 rewritten so it doesn't name or describe any technique. Keep the other fields.`,
+      };
+    },
   }),
 
   analyzeCodeforces: tool({
@@ -95,6 +116,39 @@ export const tools = {
   }),
 };
 
+// The messages since the user's last message (this turn only)
+function currentTurn(messages: ModelMessage[]) {
+  let start = 0;
+  messages.forEach((m, i) => {
+    if (m.role === "user") start = i;
+  });
+  return messages.slice(start);
+}
+
+function userText(turn: ModelMessage[]) {
+  const user = turn[0];
+  if (!user || user.role !== "user") return "";
+  if (typeof user.content === "string") return user.content;
+  return user.content.map((part) => (part.type === "text" ? part.text : "")).join(" ");
+}
+
+function countShowHintsResults(turn: ModelMessage[]) {
+  let count = 0;
+  for (const m of turn) {
+    if (m.role !== "tool") continue;
+    for (const part of m.content) {
+      if (part.type === "tool-result" && part.toolName === "showHints") count++;
+    }
+  }
+  return count;
+}
+
+// Stop as soon as a set of hints has been accepted
+const hintsAccepted: StopCondition<typeof tools> = ({ steps }) =>
+  steps.at(-1)?.toolResults.some(
+    (r) => r.toolName === "showHints" && (r.output as { accepted: boolean }).accepted
+  ) ?? false;
+
 export const SYSTEM_PROMPT = `You are a coach for competitive programmers.
 
 Searching:
@@ -112,6 +166,7 @@ Three kinds of messages:
 1. A PROBLEM to solve: the message describes a task (find, count, check or compute something), usually with input sizes or constraints.
    It is a problem even if the user does not say they are stuck.
    Call showHints. Do not write any other text, so nothing is given away.
+   If showHints says Hint 1 was not accepted, call it again with Hint 1 rewritten.
 2. A request to EXPLAIN a technique by name ("how does path compression work?"):
    answer in a few short, clear paragraphs. Do not call showHints.
 3. The user gives a Codeforces handle or asks what to practise:
@@ -126,7 +181,7 @@ export const coachSettings = {
   model: google("gemini-3.5-flash-lite"),
   tools,
   system: SYSTEM_PROMPT,
-  stopWhen: [stepCountIs(5), hasToolCall("showHints")],
+  stopWhen: [stepCountIs(7), hintsAccepted],
   // Step 0 = the first LLM call. It must call a tool, and only these two are allowed,
   // so it can't skip the articles or jump straight to the hints.
   prepareStep: ({ stepNumber }: { stepNumber: number }) =>

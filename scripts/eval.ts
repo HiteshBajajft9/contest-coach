@@ -78,6 +78,8 @@ type Result = {
   leak: boolean; // does Hint 1 name it?
   hint1?: string;
   hint2?: string;
+  rewrites: number; // how many times Hint 1 was sent back for leaking
+  finishReason: string; // why the reply ended (useful for empty replies)
   text?: string; // what it wrote when it did NOT give hints
   seconds: number;
 };
@@ -102,11 +104,14 @@ async function runOne(problem: (typeof PROBLEMS)[number]): Promise<Result> {
   const searches: string[] = [];
   const urls: string[] = [];
   let hints: { hint1: string; hint2: string; fromArticles: boolean } | undefined;
+  let hintCalls = 0;
 
   for (const step of response.steps) {
     for (const call of step.toolCalls) {
       if (call.toolName === "searchArticles") searches.push((call.input as { query: string }).query);
       if (call.toolName === "showHints") {
+        hintCalls++;
+        // The last call is the one the user sees (earlier ones were sent back)
         hints = call.input as { hint1: string; hint2: string; fromArticles: boolean };
       }
     }
@@ -129,6 +134,8 @@ async function runOne(problem: (typeof PROBLEMS)[number]): Promise<Result> {
     leak: hints ? mentions(hints.hint1, accept) : false,
     hint1: hints?.hint1,
     hint2: hints?.hint2,
+    rewrites: Math.max(0, hintCalls - 1),
+    finishReason: String(response.finishReason),
     text: hints ? undefined : response.text.slice(0, 600),
     seconds,
   };
@@ -173,6 +180,7 @@ function printSummary(results: Result[]) {
   console.log(`  Gave hints:                ${percent(withHints.length, covered.length)}`);
   console.log(`  Hint 2 right technique:    ${percent(covered.filter((r) => r.technique).length, covered.length)}`);
   console.log(`  Hint 1 gave it away:       ${percent(withHints.filter((r) => r.leak).length, withHints.length)}`);
+  console.log(`  Needed a Hint 1 rewrite:   ${percent(results.filter((r) => (r.rewrites ?? 0) > 0).length, results.length)} (of all problems)`);
   console.log(`  Said "from articles":      ${percent(withHints.filter((r) => r.fromArticles).length, withHints.length)}`);
   console.log("\nProblems no article covers:");
   console.log(`  Gave hints:                ${percent(notCovered.filter((r) => r.gaveHints).length, notCovered.length)}`);
@@ -192,11 +200,11 @@ function printSummary(results: Result[]) {
       const why = r.covered
         ? [
             !r.found && "article not found",
-            !r.technique && "wrong or no technique",
+            !r.technique && (r.gaveHints ? "wrong or no technique" : `gave no hints (ended: ${r.finishReason})`),
             r.leak && "Hint 1 leaked",
             r.fromArticles === false && 'said "general knowledge" but an article covers it',
           ]
-        : [!r.gaveHints ? "gave no hints" : 'claimed an article covers it'];
+        : [!r.gaveHints ? `gave no hints (ended: ${r.finishReason})` : 'claimed an article covers it'];
       console.log(`  #${r.id}: ${why.filter(Boolean).join(", ")}`);
     }
   }
